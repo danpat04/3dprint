@@ -10,7 +10,7 @@
 """
 import math
 
-from build123d import (Box, Cylinder, Face, Line, Location, Solid, ThreePointArc, Vector,
+from build123d import (Box, Cone, Cylinder, Face, Line, Location, Solid, ThreePointArc, Vector,
                        Vertex, Wire, extrude)
 
 from models.중문_손잡이_커버.handle import TUBE, DEPTH
@@ -188,6 +188,9 @@ def make_halves():
         left -= xcyl(HEAD_D, -X_EXT, -HALF_X + HEAD_DEPTH)
         # 오른쪽: 분할면에서 들어가는 히트셋 인서트 구멍 + 나사 끝 여유 구멍 + 입구 녹은 살 자리
         right -= xcyl(SCREW_D, -1, TIP_DEPTH)
+        # 구멍 끝은 45° 원뿔(드릴 끝) — 브리징 없이 자기 지지되는 천장
+        right -= (Cone(SCREW_D / 2, 0, SCREW_D / 2, align=None)
+                  .moved(Location((0, 0, 0), (0, 90, 0))).moved(Location((TIP_DEPTH, y, z))))
         right -= xcyl(INSERT_D, -1, INSERT_DEPTH)
         right -= xcyl(MELT_D, -1, MELT_DEPTH)
     return left, right
