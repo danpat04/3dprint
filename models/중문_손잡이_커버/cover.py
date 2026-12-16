@@ -6,11 +6,11 @@
   - YZ 윤곽: 문 쪽 수직 / 선반 / ㄷ자 안쪽 R_COVE 코브 / 세로 바 안쪽 벽 / 상단 /
              뒷면: 위는 수직, R_LEAN 의 완만한 오목 호로 밖으로 기울다가 R_DROP 방울 호로 말려 바닥으로
   - XZ 윤곽: 위는 폭 2·HALF_X 직선, R_LEAN_X 의 완만한 오목 호로 벌어지다 R_DROP 원호로 바닥
-공동이 L자라 손잡이에 형상 잠김되고 좌우 두 조각은 x 방향 나사로 조인다.
+공동이 L자라 손잡이에 형상 잠김되고 좌우 두 조각은 x 방향 M3 나사 + 오른쪽 분할면 히트셋 인서트로 조인다.
 """
 import math
 
-from build123d import (Box, Cylinder, Face, Line, Location, Polygon, Solid, ThreePointArc, Vector,
+from build123d import (Box, Cylinder, Face, Line, Location, Solid, ThreePointArc, Vector,
                        Vertex, Wire, extrude)
 
 from models.중문_손잡이_커버.handle import TUBE, DEPTH
@@ -33,10 +33,14 @@ R_TOP = 5.0            # 상단 테두리 라운드
 R_INNER = 4.0          # 코브·선반·안쪽 벽의 측면 모서리 라운드 (나사 머리 자리와 간섭 제한)
 R_DOOR = 2.0           # 문 쪽 테두리 라운드
 
-# 나사 (M3 × 20, 육각 너트는 분할면 쪽 포켓에 끼움)
+# 나사 M3 × 25: 왼쪽 바깥면 카운터보어 → 분할면 통과 → 오른쪽 분할면에 박은 히트셋 인서트에 체결
 SCREW_D = 3.4
 HEAD_D, HEAD_DEPTH = 6.2, 3.5
-NUT_AF, NUT_DEPTH = 5.8, 2.8      # 너트 대변 5.5 + 여유, 두께 2.4 + 여유
+INSERT_D = 4.0         # 인서트 구멍 지름 (M3 황동 인서트 OD 4.2~4.6 / 길이 5 기준, 인서트에 맞춰 조정)
+INSERT_L = 5.0         # 인서트 길이
+INSERT_DEPTH = INSERT_L + 1.5      # 구멍 깊이: 밀려난 플라스틱 여유
+TIP_DEPTH = 12.0       # 분할면부터 나사 끝 여유 구멍 깊이 (나사가 분할면 너머 8.4 mm 들어감)
+MELT_D, MELT_DEPTH = 5.0, 0.6      # 입구 녹은 살 받는 얕은 자리
 SCREW_POS = [(31.7, 45.0), (16.0, 31.5)]   # (y, z) — 코브 아래 솔리드 구간
 
 # --- 유도 치수 -------------------------------------------------------------
@@ -168,11 +172,6 @@ def make_block():
     return blk - leg - bar
 
 
-def _hex_pts(af):
-    r = af / math.sqrt(3)   # 외접원 반지름
-    return [(r * math.cos(math.radians(60 * i)), r * math.sin(math.radians(60 * i))) for i in range(6)]
-
-
 def make_halves():
     blk = make_block()
     big = 500.0
@@ -187,8 +186,8 @@ def make_halves():
         # 왼쪽: 관통 구멍 + 바깥면 카운터보어 (머리). 곡면 위에서도 자리가 나오도록 바깥에서 깊게
         left -= xcyl(SCREW_D, -X_EXT, 1)
         left -= xcyl(HEAD_D, -X_EXT, -HALF_X + HEAD_DEPTH)
-        # 오른쪽: 분할면 육각 너트 포켓 + 나사 끝 여유 구멍
-        right -= xcyl(SCREW_D, -1, 9)
-        hexa = extrude(Polygon(*_hex_pts(NUT_AF), align=None), NUT_DEPTH + 1)
-        right -= hexa.moved(Location((0, 0, 0), (0, 90, 0))).moved(Location((-1, y, z)))
+        # 오른쪽: 분할면에서 들어가는 히트셋 인서트 구멍 + 나사 끝 여유 구멍 + 입구 녹은 살 자리
+        right -= xcyl(SCREW_D, -1, TIP_DEPTH)
+        right -= xcyl(INSERT_D, -1, INSERT_DEPTH)
+        right -= xcyl(MELT_D, -1, MELT_DEPTH)
     return left, right
