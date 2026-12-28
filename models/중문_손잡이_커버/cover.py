@@ -16,8 +16,9 @@ from build123d import (Box, Cone, Cylinder, Face, Line, Location, Solid, ThreePo
 from models.중문_손잡이_커버.handle import TUBE, DEPTH
 
 # --- 설계 파라미터 ---------------------------------------------------------
-PAD_T = 1.0            # 공동 네 면에 붙이는 부직포(펠트) 테이프 두께
-CLEAR = 0.8            # 손잡이 각 면 여유 = 패딩 두께의 약 80% (눌림 고려). 패딩 없이 쓰면 0.3
+TAPE_T = 0.5           # 손잡이에 띠로 감는 자기융착 실리콘 테이프 두께 (당겨 감으면 ≈0.4)
+CLEAR_X = 0.4          # 좌우 면 여유: 당겨 감은 한 겹이 살짝 눌리며 잡도록
+CLEAR = 1.0            # 위아래·앞뒤 면 여유: 한 겹 위로 0.5~0.6 뜸. 이음매(두 겹 ≈0.9)는 이 면에 둔다
 WALL = 7.0             # 바깥 벽 두께 (뒷면 수직부·좌우 직선부)
 WALL_BOT = 12.0        # 바닥 벽 두께 (방울 최저점)
 SHELF = 12.0           # 아래 다리 윗면 위 선반 두께 (나사가 지나감)
@@ -54,7 +55,7 @@ Z0, Z1 = -(CLEAR + WALL_BOT), TUBE + BAR_COVER  # 바닥 최저 / 상단
 Z_DROP = Z0 + R_DROP                       # 정면 원호 중심 (z)
 Y_IN = DEPTH - TUBE - CLEAR - WALL_IN      # 세로 바 커버 안쪽 벽 면 (y)
 Z_SHELF = TUBE + CLEAR + SHELF             # 선반 윗면 (z)
-CAV_HX = TUBE / 2 + CLEAR                  # 공동 반폭
+CAV_HX = TUBE / 2 + CLEAR_X                # 공동 반폭 (좌우)
 X_EXT = R_DROP + 5                         # YZ 압출 반폭 (XZ 윤곽보다 넓게)
 EPS = 1e-3
 
