@@ -9,6 +9,10 @@ models/
   CLAUDE.md                    이 파일 (워크플로 정본)
   _lib/
     iter.py                    finalize_iteration() 헬퍼
+    check.py                   간격·겹침·단면·출력 전 점검·PASS/FAIL (4 단계 검증)
+    measure.py                 치수·부피·면 개수
+    regress.py, baseline/      전 모델 회귀 검사 (의존성 올릴 때)
+    selftest.py                check.py 자가 점검
   <project_name>/              각 모델링 프로젝트
     README.md                  스펙 + 진행 기록 + 최종 결과 문서
     model.py                   모델링 코드 (단일 파트)
@@ -21,6 +25,8 @@ models/
       iter_001_front.png
       iter_001_top.png
       iter_001_side.png
+      iter_001_sec_X0.png      sections= 를 줬을 때만
+      iter_001.json            치수 + 점검 결과
       iter_002_*.{step,png}
       ...
     exports/
@@ -62,7 +68,12 @@ finalize_iteration(part.part)
 2. `intermediate/` 의 기존 `iter_NNN.*` 스캔 → 다음 번호 결정
 3. `intermediate/iter_NNN.step` + 4방향 PNG (iso/front/top/side) 저장
 4. `exports/<프로젝트명>.step` 덮어쓰기
-5. `show()` 호출 — **뷰어는 더 이상 없다.** 실패해도 iter.py 가 감싸 처리하므로 무시한다
+5. `sections=[("X", 0), ("Z", 5)]` 를 주면 그 평면에서 자른 `iter_NNN_sec_X0.png` 도 저장
+6. 치수(`measure:`)와 출력 전 점검(`audit:`)을 출력하고 `iter_NNN.json` 에 저장. 문제가 있으면
+   `!!! WARNING` 줄이 나온다 (유효하지 않은 B-rep, 닫히지 않은 메시, 솔리드 수가 다름).
+   솔리드가 여러 개인 게 맞으면 `expect_solids=` 로 개수를 알려 준다
+
+뷰어로 밀어 넣는 `show()` 는 없다 — 확인은 패널에서 한다 (아래 5 단계).
 
 다중 파트 프로젝트는 `body.py` 등 분리 + `assembly.py` 끝에서 `finalize_iteration(assembled_part)` 호출.
 
@@ -90,6 +101,26 @@ STEP 으로 내보내려면 삼각형마다 B-rep 면을 만들어야 하는데,
 - 의도하지 않은 형상 결함(잘못된 위치 구멍, 누락된 feature, 꼬임 등) 점검
 - 발견된 문제는 다음 iter 에서 수정
 
+PNG 로 안 보이는 것은 `models/_lib/check.py` 로 잰다:
+- **`!!! WARNING` 이 나오면 그냥 넘기지 않는다** — 고치거나, 의도한 것임을 확인한다
+- **속이 있는 모델은 `sections=`** 로 단면을 뽑아 함께 Read. 넓이만 필요하면 `section(part, "Z", 5)["area"]`
+- **수치로 된 acceptance criteria 는 `Checks`** 로 옮겨 실행할 때마다 PASS/FAIL 을 본다
+- **결합하는 파트는 `clearance(a, b)`** (최소 거리, `apart` / `touching` / `interpenetrating`) 와
+  `interference(a, b)` (겹친 부피와 위치). 앉는 면이 닿아 있으면 거리가 0 이라 옆 틈이 안 보인다 —
+  빠지는 방향으로 조금 옮겨서 다시 잰다
+- 이미 있는 파일은 `audit_file("….step")` / `audit_file("….stl")`
+
+```python
+from models._lib.check import Checks, clearance
+
+c = Checks()
+c.expect("외경", body.bounding_box().size.X, 30, tol=0.1)
+c.expect("핀 옆 틈", clearance(Pos(0, 0, 0.5) * pin, body)["distance"], 0.15, tol=0.02)
+c.expect("조립 상태 겹침 없음", clearance(pin, body)["overlap_volume"], 0)
+finalize_iteration(Compound([body, pin]), sections=[("X", 0)], expect_solids=2)
+c.report()                      # raise_on_fail=True 면 실패 시 멈춘다
+```
+
 ### 5. 사용자 확인 → 피드백 → 다음 iter
 사용자가 **`danp.at/tools/modeling` 패널**에서 결과 확인 → 피드백 제공 → Claude 가 `model.py` 수정 → 재실행 → iter_002 자동 생성.
 
@@ -112,13 +143,27 @@ STEP 으로 내보내려면 삼각형마다 B-rep 면을 만들어야 하는데,
 - **확인 경로**: `danp.at/tools/modeling` (도구 `modeler`, 저장소는 `~/workspace/modeler`).
   프로젝트마다 Claude 세션이 하나 붙고, 저장소 전체가 `/workspace` 에 마운트되며 작업 위치는 그 모델 폴더다.
   세션에서는 `cd /workspace && python -m models.<프로젝트>.<파일>`, 터미널에서는 `uv run python -m ...`.
-  구 ocp_vscode 뷰어(`localhost:3939`)는 쓰지 않는다 — 세션 컨테이너에 없고, `show()` 실패는 무해하다
+  구 ocp_vscode 뷰어(`localhost:3939`)는 쓰지 않는다 — `ocp-vscode` 의존성과 `show()` 호출도 제거했다
 - **`.gitignore`**: `*.step`, `*.stl`, `*.npz`, `exports/`, `intermediate/` 는 루트 `.gitignore` 에 제외 (재생성 가능). 오래 걸리는 중간 계산을 캐시하는 프로젝트는 보조 스크립트와 캐시를 `work/` 에 둔다 — **스크립트(.py)는 git 에 남고** 캐시(`.npz`)만 빠진다. git 에 남는 결과물은 `images/` 의 최종 PNG + `model.py` 소스. `uv.lock` 은 의존성 재현성 위해 커밋됨
 - **f3d 렌더 옵션**: scene up=+Z, AO+AA 활성화. 변경하려면 `_lib/iter.py` 수정
 
 ## 검증 한계 (Claude 가 못 보는 것)
 
-- **실제 조립 가능성** — 다른 파트와의 fit 은 사용자가 패널에서 직접 확인
-- **3D 프린트 가능성** — 오버행/얇은 벽/서포트 필요성 같은 출력 관점 검토는 사용자 영역
-- **내부 구조** — 단면(section) PNG 는 현재 기본 셋에 없음. 필요하면 사용자가 요청
-- **치수 정확성** — PNG 만으로는 mm 단위 검증 불가능. STEP 파일의 BBox/볼륨/면 개수 같은 정량 지표는 별도 코드 assert로 보완해야 함 (현재 미구현, 필요해지면 헬퍼 확장)
+숫자와 단면으로 확인되는 것: 치수·부피, 파트 사이 간격과 겹침, 내부 구조, B-rep 유효성, 메시 수밀.
+**모델에 넣은 치수가 맞는지까지만** 알려 준다. 아래는 여전히 못 본다:
+
+- **실제 끼움** — 모델의 간격 0.15 가 출력 후에도 0.15 는 아니다. 공차 값은 사용자에게 확인받고, 결과는 실물로 판단
+- **움직이는 동작** — `clearance` 는 놓인 자세 하나만 본다. 회전·슬라이드는 자세를 바꿔 가며 재야 한다
+- **오버행 / 서포트 / 얇은 벽** — 자동 점검이 없다. 단면 그림으로 짐작은 하되 최종 판단은 사용자와 슬라이서
+- **메시 모델의 간격·단면** — `clearance` / `interference` / `section` 은 솔리드만 받는다
+
+## build123d 0.14 주의
+
+- **스케치에서 `fillet()` / `chamfer()` 를 한 번 한 뒤에는 꼭짓점을 다시 고른다.** 앞서 골라 둔 꼭짓점을 넘기면
+  에러 없이 무시되고 필렛이 빠진다
+- **비대칭 `chamfer(length, length2)` 에는 `reference=` 면을 준다.** 없으면 어느 쪽이 length 인지 정해지지 않는다
+- Compound 의 `.volume` 은 안에 든 솔리드를 전부 더한다 (0.10 은 일부를 빠뜨렸다)
+- `vtk` 는 더 이상 딸려 오지 않아 `pyproject.toml` 에 직접 넣었다
+- **의존성을 올리기 전후에는 회귀 검사**: `uv run python -m models._lib.regress snapshot --out <json> --timeout 600` 을
+  뜨고 `... regress compare models/_lib/baseline/build123d-0.14.0.json <json>` 으로 비교한다 (약 3~5 분).
+  `uv run python -m models._lib.selftest` 도 함께 돌린다

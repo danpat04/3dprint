@@ -1,0 +1,6180 @@
+{
+ "meta": {
+  "build123d": "0.10.0",
+  "packages": {
+   "build123d": "0.10.0",
+   "cadquery-ocp": "7.8.1.1.post1",
+   "cadquery-ocp-proxy": "7.9.3.1",
+   "numpy": "2.4.4",
+   "ocp_gordon": "0.2.0",
+   "ocpsvg": "0.5.0",
+   "scikit-image": "0.26.0",
+   "scipy": "1.17.1",
+   "trimesh": "5.1.1",
+   "vtk": "9.3.1"
+  },
+  "python": "3.12.3",
+  "date": "2026-12-29T02:01:08+00:00",
+  "git_commit": "4e4f646e4b67eb431754819d5de4766c9430108c",
+  "git_dirty": true,
+  "wall_time": 301.9,
+  "only": null,
+  "timeout": 600.0
+ },
+ "modules": [
+  {
+   "module": "models.juice_pack_holder.model",
+   "file": "models/juice_pack_holder/model.py",
+   "status": "ok",
+   "duration": 2.67,
+   "shapes": [
+    {
+     "key": "models/juice_pack_holder/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/juice_pack_holder/model.py",
+     "type": "shape",
+     "volume": 25563.98513106072,
+     "area": 33410.85472885555,
+     "bbox_min": [
+      -26.0000001,
+      -31.000000100000012,
+      0.0
+     ],
+     "bbox_max": [
+      26.0000001,
+      31.000000100000005,
+      79.0
+     ],
+     "bbox_size": [
+      52.0000002,
+      62.00000020000002,
+      79.0
+     ],
+     "center": [
+      4.223679272716925e-15,
+      1.1280122643072223e-15,
+      34.57744133993112
+     ],
+     "solids": 1,
+     "faces": 67,
+     "edges": 144,
+     "vertices": 80,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.monitor_stand.assembly",
+   "file": "models/monitor_stand/assembly.py",
+   "status": "ok",
+   "duration": 2.27,
+   "shapes": [
+    {
+     "key": "models/monitor_stand/assembly.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/monitor_stand/assembly.py",
+     "type": "shape",
+     "volume": 279196.8314334773,
+     "area": 66816.77775206618,
+     "bbox_min": [
+      -10.0,
+      0.0,
+      0.0
+     ],
+     "bbox_max": [
+      84.4,
+      200.0,
+      142.0
+     ],
+     "bbox_size": [
+      94.4,
+      200.0,
+      142.0
+     ],
+     "center": [
+      37.19999999999998,
+      122.58078024858786,
+      37.85760259672271
+     ],
+     "solids": 4,
+     "faces": 74,
+     "edges": 156,
+     "vertices": 104,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.monitor_stand.pillar",
+   "file": "models/monitor_stand/pillar.py",
+   "status": "ok",
+   "duration": 1.97,
+   "shapes": [
+    {
+     "key": "models/monitor_stand/pillar.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/monitor_stand/pillar.py",
+     "type": "shape",
+     "volume": 16486.632296454332,
+     "area": 5065.425649839741,
+     "bbox_min": [
+      -37.1,
+      -7.5,
+      -7.5
+     ],
+     "bbox_max": [
+      37.10000000000001,
+      7.5,
+      7.5
+     ],
+     "bbox_size": [
+      74.20000000000002,
+      15.0,
+      15.0
+     ],
+     "center": [
+      9.929805152161662e-16,
+      -1.5141377443064565e-16,
+      1.2800139453958393e-16
+     ],
+     "solids": 1,
+     "faces": 10,
+     "edges": 18,
+     "vertices": 12,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.monitor_stand.print_parts",
+   "file": "models/monitor_stand/print_parts.py",
+   "status": "ok",
+   "duration": 2.17,
+   "shapes": [
+    {
+     "key": "models/monitor_stand/print_parts.py:export_step:t_piece.step#0",
+     "kind": "export_step",
+     "label": "t_piece.step",
+     "source": "models/monitor_stand/print_parts.py",
+     "type": "shape",
+     "volume": 123111.78342028431,
+     "area": 28342.963226193355,
+     "bbox_min": [
+      -10.0,
+      0.0,
+      0.0
+     ],
+     "bbox_max": [
+      10.0,
+      200.0,
+      142.0
+     ],
+     "bbox_size": [
+      20.0,
+      200.0,
+      142.0
+     ],
+     "center": [
+      -0.18335094926615564,
+      116.90016983978119,
+      35.56196204294481
+     ],
+     "solids": 1,
+     "faces": 27,
+     "edges": 60,
+     "vertices": 40,
+     "is_valid": true
+    },
+    {
+     "key": "models/monitor_stand/print_parts.py:export_step:pillar.step#0",
+     "kind": "export_step",
+     "label": "pillar.step",
+     "source": "models/monitor_stand/print_parts.py",
+     "type": "shape",
+     "volume": 16486.632296454332,
+     "area": 5065.425649839741,
+     "bbox_min": [
+      -37.1,
+      -7.5,
+      -7.5
+     ],
+     "bbox_max": [
+      37.10000000000001,
+      7.5,
+      7.5
+     ],
+     "bbox_size": [
+      74.20000000000002,
+      15.0,
+      15.0
+     ],
+     "center": [
+      9.929805152161662e-16,
+      -1.5141377443064565e-16,
+      1.2800139453958393e-16
+     ],
+     "solids": 1,
+     "faces": 10,
+     "edges": 18,
+     "vertices": 12,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.monitor_stand.t_piece",
+   "file": "models/monitor_stand/t_piece.py",
+   "status": "ok",
+   "duration": 2.12,
+   "shapes": [
+    {
+     "key": "models/monitor_stand/t_piece.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/monitor_stand/t_piece.py",
+     "type": "shape",
+     "volume": 123111.78342028431,
+     "area": 28342.963226193355,
+     "bbox_min": [
+      -10.0,
+      0.0,
+      0.0
+     ],
+     "bbox_max": [
+      10.0,
+      200.0,
+      142.0
+     ],
+     "bbox_size": [
+      20.0,
+      200.0,
+      142.0
+     ],
+     "center": [
+      -0.18335094926615564,
+      116.90016983978119,
+      35.56196204294481
+     ],
+     "solids": 1,
+     "faces": 27,
+     "edges": 60,
+     "vertices": 40,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.mouse_case.case",
+   "file": "models/mouse_case/case.py",
+   "status": "ok",
+   "duration": 2.12,
+   "shapes": [
+    {
+     "key": "models/mouse_case/case.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/mouse_case/case.py",
+     "type": "shape",
+     "volume": 43849.18956845969,
+     "area": 41526.482641078735,
+     "bbox_min": [
+      -32.5,
+      -56.35,
+      0.0
+     ],
+     "bbox_max": [
+      32.5,
+      56.35,
+      29.0
+     ],
+     "bbox_size": [
+      65.0,
+      112.7,
+      29.0
+     ],
+     "center": [
+      -3.737869324871817,
+      7.674327461186059e-16,
+      16.291957146516012
+     ],
+     "solids": 1,
+     "faces": 26,
+     "edges": 66,
+     "vertices": 44,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.mouse_case.cover",
+   "file": "models/mouse_case/cover.py",
+   "status": "ok",
+   "duration": 2.07,
+   "shapes": [
+    {
+     "key": "models/mouse_case/cover.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/mouse_case/cover.py",
+     "type": "shape",
+     "volume": 8377.62633391649,
+     "area": 6774.199074080181,
+     "bbox_min": [
+      -31.75,
+      -54.7,
+      0.0
+     ],
+     "bbox_max": [
+      -4.399999999999999,
+      54.70000000000002,
+      2.850000000000005
+     ],
+     "bbox_size": [
+      27.35,
+      109.40000000000002,
+      2.850000000000005
+     ],
+     "center": [
+      -17.995490554465423,
+      3.416321074210151e-14,
+      1.421928710320965
+     ],
+     "solids": 1,
+     "faces": 12,
+     "edges": 24,
+     "vertices": 16,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.name_tag.export",
+   "file": "models/name_tag/export.py",
+   "status": "ok",
+   "duration": 2.62,
+   "shapes": [
+    {
+     "key": "models/name_tag/export.py:export_step:앞_-_오른쪽.step#0",
+     "kind": "export_step",
+     "label": "앞_-_오른쪽.step",
+     "source": "models/name_tag/export.py",
+     "type": "shape",
+     "volume": 3825.9340955445887,
+     "area": 4152.801059225687,
+     "bbox_min": [
+      -1.6653345369377348e-16,
+      -1.6653345369377348e-16,
+      -3.3306690738754696e-15
+     ],
+     "bbox_max": [
+      76.73828145,
+      20.81640625,
+      3.0000001
+     ],
+     "bbox_size": [
+      76.73828145,
+      20.81640625,
+      3.000000100000003
+     ],
+     "center": [
+      39.12571740398597,
+      10.414001171269003,
+      1.2558034224422698
+     ],
+     "solids": 11,
+     "faces": 163,
+     "edges": 389,
+     "vertices": 248,
+     "is_valid": true
+    },
+    {
+     "key": "models/name_tag/export.py:export_step:앞_-_오른쪽_plate.step#0",
+     "kind": "export_step",
+     "label": "앞_-_오른쪽_plate.step",
+     "source": "models/name_tag/export.py",
+     "type": "shape",
+     "volume": 3683.7436363571082,
+     "area": 3484.401632707493,
+     "bbox_min": [
+      -1.6653345369377348e-16,
+      -1.6653345369377348e-16,
+      -3.3306690738754696e-15
+     ],
+     "bbox_max": [
+      76.73828145,
+      20.81640625,
+      2.4
+     ],
+     "bbox_size": [
+      76.73828145,
+      20.81640625,
+      2.400000000000003
+     ],
+     "center": [
+      38.81306168736891,
+      10.408203124999996,
+      1.199999999999999
+     ],
+     "solids": 1,
+     "faces": 45,
+     "edges": 95,
+     "vertices": 52,
+     "is_valid": true
+    },
+    {
+     "key": "models/name_tag/export.py:export_step:앞_-_오른쪽_text.step#0",
+     "kind": "export_step",
+     "label": "앞_-_오른쪽_text.step",
+     "source": "models/name_tag/export.py",
+     "type": "shape",
+     "volume": 142.1904591874805,
+     "area": 668.3994265181946,
+     "bbox_min": [
+      19.0,
+      5.0,
+      2.3999999
+     ],
+     "bbox_max": [
+      70.73828144999999,
+      15.81640625,
+      3.0000001
+     ],
+     "bbox_size": [
+      51.73828144999999,
+      10.81640625,
+      0.6000001999999998
+     ],
+     "center": [
+      47.21494991286971,
+      10.564290818019334,
+      2.7
+     ],
+     "solids": 10,
+     "faces": 118,
+     "edges": 294,
+     "vertices": 196,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.name_tag.layout",
+   "file": "models/name_tag/layout.py",
+   "status": "ok",
+   "duration": 3.77,
+   "shapes": [
+    {
+     "key": "models/name_tag/layout.py:export_step:set_4way.step#0",
+     "kind": "export_step",
+     "label": "set_4way.step",
+     "source": "models/name_tag/layout.py",
+     "type": "shape",
+     "volume": 14223.386148379363,
+     "area": 15364.319893284757,
+     "bbox_min": [
+      -1.6653345369377348e-16,
+      -1.6653345369377348e-16,
+      -3.3306690738754696e-15
+     ],
+     "bbox_max": [
+      76.73828145,
+      101.3125,
+      3.0000001
+     ],
+     "bbox_size": [
+      76.73828145,
+      101.3125,
+      3.000000100000003
+     ],
+     "center": [
+      36.70405594752513,
+      49.62993391502607,
+      1.2527159892860598
+     ],
+     "solids": 42,
+     "faces": 610,
+     "edges": 1442,
+     "vertices": 916,
+     "is_valid": true
+    },
+    {
+     "key": "models/name_tag/layout.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/name_tag/layout.py",
+     "type": "shape",
+     "volume": 14223.386148379363,
+     "area": 15364.319893284757,
+     "bbox_min": [
+      -1.6653345369377348e-16,
+      -1.6653345369377348e-16,
+      -3.3306690738754696e-15
+     ],
+     "bbox_max": [
+      76.73828145,
+      101.3125,
+      3.0000001
+     ],
+     "bbox_size": [
+      76.73828145,
+      101.3125,
+      3.000000100000003
+     ],
+     "center": [
+      36.70405594752513,
+      49.62993391502607,
+      1.2527159892860598
+     ],
+     "solids": 42,
+     "faces": 610,
+     "edges": 1442,
+     "vertices": 916,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.name_tag.model",
+   "file": "models/name_tag/model.py",
+   "status": "ok",
+   "duration": 2.27,
+   "shapes": [
+    {
+     "key": "models/name_tag/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/name_tag/model.py",
+     "type": "shape",
+     "volume": 3825.9340955445887,
+     "area": 4152.801059225687,
+     "bbox_min": [
+      -1.6653345369377348e-16,
+      -1.6653345369377348e-16,
+      -3.3306690738754696e-15
+     ],
+     "bbox_max": [
+      76.73828145,
+      20.81640625,
+      3.0000001
+     ],
+     "bbox_size": [
+      76.73828145,
+      20.81640625,
+      3.000000100000003
+     ],
+     "center": [
+      39.12571740398597,
+      10.414001171269003,
+      1.2558034224422698
+     ],
+     "solids": 11,
+     "faces": 163,
+     "edges": 389,
+     "vertices": 248,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.name_tag_small.layout",
+   "file": "models/name_tag_small/layout.py",
+   "status": "ok",
+   "duration": 3.27,
+   "shapes": [
+    {
+     "key": "models/name_tag_small/layout.py:export_step:names_4.step#0",
+     "kind": "export_step",
+     "label": "names_4.step",
+     "source": "models/name_tag_small/layout.py",
+     "type": "shape",
+     "volume": 2431.8010065973945,
+     "area": 3283.3473388625553,
+     "bbox_min": [
+      -1.6653345369377348e-16,
+      -1.6653345369377348e-16,
+      -2.0539125955565396e-15
+     ],
+     "bbox_max": [
+      27.78955088125,
+      51.54345713125,
+      3.0000001
+     ],
+     "bbox_size": [
+      27.78955088125,
+      51.54345713125,
+      3.000000100000002
+     ],
+     "center": [
+      14.72202237691306,
+      25.839952896665945,
+      1.2682315594161897
+     ],
+     "solids": 34,
+     "faces": 385,
+     "edges": 879,
+     "vertices": 562,
+     "is_valid": true
+    },
+    {
+     "key": "models/name_tag_small/layout.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/name_tag_small/layout.py",
+     "type": "shape",
+     "volume": 2431.8010065973945,
+     "area": 3283.3473388625553,
+     "bbox_min": [
+      -1.6653345369377348e-16,
+      -1.6653345369377348e-16,
+      -2.0539125955565396e-15
+     ],
+     "bbox_max": [
+      27.78955088125,
+      51.54345713125,
+      3.0000001
+     ],
+     "bbox_size": [
+      27.78955088125,
+      51.54345713125,
+      3.000000100000002
+     ],
+     "center": [
+      14.72202237691306,
+      25.839952896665945,
+      1.2682315594161897
+     ],
+     "solids": 34,
+     "faces": 385,
+     "edges": 879,
+     "vertices": 562,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.name_tag_small.model",
+   "file": "models/name_tag_small/model.py",
+   "status": "ok",
+   "duration": 2.17,
+   "shapes": [
+    {
+     "key": "models/name_tag_small/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/name_tag_small/model.py",
+     "type": "shape",
+     "volume": 606.526040977561,
+     "area": 809.9946002894899,
+     "bbox_min": [
+      -1.6653345369377348e-16,
+      -1.6653345369377348e-16,
+      -2.0539125955565396e-15
+     ],
+     "bbox_max": [
+      27.57373056875,
+      9.890625,
+      3.0000001
+     ],
+     "bbox_size": [
+      27.57373056875,
+      9.890625,
+      3.000000100000002
+     ],
+     "center": [
+      14.712600633591615,
+      4.953060853307691,
+      1.2636993540185144
+     ],
+     "solids": 8,
+     "faces": 94,
+     "edges": 216,
+     "vertices": 138,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.puck_screen_holder.model",
+   "file": "models/puck_screen_holder/model.py",
+   "status": "ok",
+   "duration": 2.67,
+   "shapes": [
+    {
+     "key": "models/puck_screen_holder/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/puck_screen_holder/model.py",
+     "type": "shape",
+     "volume": 27160.446910536637,
+     "area": 19263.754369096318,
+     "bbox_min": [
+      -19.2,
+      -15.0,
+      -5.0
+     ],
+     "bbox_max": [
+      215.0,
+      221.25,
+      48.0
+     ],
+     "bbox_size": [
+      234.2,
+      236.25,
+      53.0
+     ],
+     "center": [
+      60.80548596774071,
+      80.04146949087686,
+      7.961876430301873
+     ],
+     "solids": 8,
+     "faces": 172,
+     "edges": 350,
+     "vertices": 230,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.shrimp_scoop.assembly",
+   "file": "models/shrimp_scoop/assembly.py",
+   "status": "ok",
+   "duration": 2.52,
+   "shapes": [
+    {
+     "key": "models/shrimp_scoop/assembly.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/shrimp_scoop/assembly.py",
+     "type": "shape",
+     "volume": 1781.3580679150894,
+     "area": 3245.157626124289,
+     "bbox_min": [
+      -58.825,
+      -15.35,
+      0.0
+     ],
+     "bbox_max": [
+      55.5,
+      15.35,
+      40.0
+     ],
+     "bbox_size": [
+      114.325,
+      30.7,
+      40.0
+     ],
+     "center": [
+      -0.5571510027479745,
+      -3.2244938520103944e-15,
+      5.93857730310576
+     ],
+     "solids": 3,
+     "faces": 48,
+     "edges": 105,
+     "vertices": 83,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.shrimp_scoop.bowl",
+   "file": "models/shrimp_scoop/bowl.py",
+   "status": "ok",
+   "duration": 2.27,
+   "shapes": [
+    {
+     "key": "models/shrimp_scoop/bowl.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/shrimp_scoop/bowl.py",
+     "type": "shape",
+     "volume": 1409.8405441665968,
+     "area": 2259.324718948138,
+     "bbox_min": [
+      -15.35,
+      -15.35,
+      0.0
+     ],
+     "bbox_max": [
+      15.35,
+      15.35,
+      9.5
+     ],
+     "bbox_size": [
+      30.7,
+      30.7,
+      9.5
+     ],
+     "center": [
+      -0.10562012715155886,
+      2.587663458830964e-16,
+      4.406952129628792
+     ],
+     "solids": 1,
+     "faces": 23,
+     "edges": 50,
+     "vertices": 40,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.shrimp_scoop.handle",
+   "file": "models/shrimp_scoop/handle.py",
+   "status": "ok",
+   "duration": 2.07,
+   "shapes": [
+    {
+     "key": "models/shrimp_scoop/handle.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/shrimp_scoop/handle.py",
+     "type": "shape",
+     "volume": 175.00000000000006,
+     "area": 456.9999999999999,
+     "bbox_min": [
+      -0.5,
+      -1.75,
+      0.0
+     ],
+     "bbox_max": [
+      10.5,
+      1.75,
+      40.0
+     ],
+     "bbox_size": [
+      11.0,
+      3.5,
+      40.0
+     ],
+     "center": [
+      1.1,
+      -4.5519144009631403e-17,
+      23.89999999999999
+     ],
+     "solids": 1,
+     "faces": 8,
+     "edges": 18,
+     "vertices": 12,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.shrimp_scoop.ring",
+   "file": "models/shrimp_scoop/ring.py",
+   "status": "ok",
+   "duration": 2.22,
+   "shapes": [
+    {
+     "key": "models/shrimp_scoop/ring.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/shrimp_scoop/ring.py",
+     "type": "shape",
+     "volume": 196.51752374849286,
+     "area": 528.8329071761516,
+     "bbox_min": [
+      -13.825,
+      -13.825,
+      0.0
+     ],
+     "bbox_max": [
+      13.533292282367974,
+      13.825,
+      2.0
+     ],
+     "bbox_size": [
+      27.358292282367973,
+      27.65,
+      2.0
+     ],
+     "center": [
+      -0.34495286347623316,
+      -1.7262004868755028e-15,
+      0.9318904585565546
+     ],
+     "solids": 1,
+     "faces": 17,
+     "edges": 37,
+     "vertices": 31,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.bubble.bubble_head",
+   "file": "models/장난감/bubble/bubble_head.py",
+   "status": "ok",
+   "duration": 2.12,
+   "shapes": [
+    {
+     "key": "models/장난감/bubble/bubble_head.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/장난감/bubble/bubble_head.py",
+     "type": "shape",
+     "volume": 24622.385930222616,
+     "area": 18197.550006104593,
+     "bbox_min": [
+      -45.0000001,
+      -45.0000001,
+      0.0
+     ],
+     "bbox_max": [
+      45.0000001,
+      45.0000001,
+      12.5000001
+     ],
+     "bbox_size": [
+      90.0000002,
+      90.0000002,
+      12.5000001
+     ],
+     "center": [
+      -3.3613321672351914e-15,
+      -2.523154120246048e-15,
+      9.270943794183403
+     ],
+     "solids": 1,
+     "faces": 61,
+     "edges": 171,
+     "vertices": 114,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.bubble.bubble_inner",
+   "file": "models/장난감/bubble/bubble_inner.py",
+   "status": "ok",
+   "duration": 3.02,
+   "shapes": [
+    {
+     "key": "models/장난감/bubble/bubble_inner.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/장난감/bubble/bubble_inner.py",
+     "type": "shape",
+     "volume": 7210.59147220249,
+     "area": 19768.829807597613,
+     "bbox_min": [
+      -39.80000010000019,
+      -39.80000008795679,
+      -5.9368176107677775e-15
+     ],
+     "bbox_max": [
+      39.80000010000001,
+      39.80000008795679,
+      50.000000199999995
+     ],
+     "bbox_size": [
+      79.60000020000021,
+      79.60000017591358,
+      50.0000002
+     ],
+     "center": [
+      3.8959780836610333e-05,
+      2.3284185913438938e-07,
+      27.84002296605081
+     ],
+     "solids": 1,
+     "faces": 4,
+     "edges": 6,
+     "vertices": 4,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.bubble.bubble_tip",
+   "file": "models/장난감/bubble/bubble_tip.py",
+   "status": "ok",
+   "duration": 2.42,
+   "shapes": [
+    {
+     "key": "models/장난감/bubble/bubble_tip.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/장난감/bubble/bubble_tip.py",
+     "type": "shape",
+     "volume": 697.433569096934,
+     "area": 1104.2698177368125,
+     "bbox_min": [
+      -10.0,
+      -10.0,
+      0.0
+     ],
+     "bbox_max": [
+      10.0,
+      10.0,
+      8.0
+     ],
+     "bbox_size": [
+      20.0,
+      20.0,
+      8.0
+     ],
+     "center": [
+      -1.0106459240077868e-14,
+      -1.9615354978045405e-15,
+      4.0
+     ],
+     "solids": 1,
+     "faces": 4,
+     "edges": 6,
+     "vertices": 4,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.bubble.bubble_tube",
+   "file": "models/장난감/bubble/bubble_tube.py",
+   "status": "ok",
+   "duration": 2.37,
+   "shapes": [
+    {
+     "key": "models/장난감/bubble/bubble_tube.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/장난감/bubble/bubble_tube.py",
+     "type": "shape",
+     "volume": 77560.95557920166,
+     "area": 54817.11114673441,
+     "bbox_min": [
+      -43.0000001000002,
+      -43.000000086949186,
+      0.0
+     ],
+     "bbox_max": [
+      43.00000010000002,
+      43.000000086949186,
+      200.0000001
+     ],
+     "bbox_size": [
+      86.00000020000022,
+      86.00000017389837,
+      200.0000001
+     ],
+     "center": [
+      3.0049123153868305e-05,
+      -1.0284857252759315e-14,
+      80.78989940042341
+     ],
+     "solids": 1,
+     "faces": 6,
+     "edges": 10,
+     "vertices": 6,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.light_baton.model",
+   "file": "models/장난감/light_baton/model.py",
+   "status": "ok",
+   "duration": 2.07,
+   "shapes": [
+    {
+     "key": "models/장난감/light_baton/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/장난감/light_baton/model.py",
+     "type": "shape",
+     "volume": 5622.710481257032,
+     "area": 11270.132872943524,
+     "bbox_min": [
+      -9.8,
+      -9.8,
+      0.0
+     ],
+     "bbox_max": [
+      9.8,
+      9.8,
+      95.0
+     ],
+     "bbox_size": [
+      19.6,
+      19.6,
+      95.0
+     ],
+     "center": [
+      -1.1322764943407134e-15,
+      -3.8524068754624233e-16,
+      39.50134703488887
+     ],
+     "solids": 1,
+     "faces": 10,
+     "edges": 17,
+     "vertices": 11,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.닌텐도스위치홀더.model",
+   "file": "models/장난감/닌텐도스위치홀더/model.py",
+   "status": "ok",
+   "duration": 2.02,
+   "shapes": [
+    {
+     "key": "models/장난감/닌텐도스위치홀더/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/장난감/닌텐도스위치홀더/model.py",
+     "type": "shape",
+     "volume": 38967.0,
+     "area": 27978.995121145934,
+     "bbox_min": [
+      0.0,
+      0.0,
+      -2.220446049250313e-16
+     ],
+     "bbox_max": [
+      63.400000000000006,
+      100.0,
+      27.0
+     ],
+     "bbox_size": [
+      63.400000000000006,
+      100.0,
+      27.0
+     ],
+     "center": [
+      28.028688377344924,
+      49.99999999999998,
+      8.88562544375155
+     ],
+     "solids": 1,
+     "faces": 22,
+     "edges": 60,
+     "vertices": 40,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.레고_코인.coin",
+   "file": "models/장난감/레고_코인/coin.py",
+   "status": "ok",
+   "duration": 2.02,
+   "shapes": [
+    {
+     "key": "models/장난감/레고_코인/coin.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/장난감/레고_코인/coin.py",
+     "type": "shape",
+     "volume": 1192.517678974925,
+     "area": 669.4576048461358,
+     "bbox_min": [
+      -7.85,
+      -7.85,
+      0.0
+     ],
+     "bbox_max": [
+      7.85,
+      7.85,
+      6.2
+     ],
+     "bbox_size": [
+      15.7,
+      15.7,
+      6.2
+     ],
+     "center": [
+      -1.0963348022835264e-15,
+      3.262780376858753e-17,
+      3.0999999999999996
+     ],
+     "solids": 1,
+     "faces": 5,
+     "edges": 7,
+     "vertices": 4,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.레고_코인.export",
+   "file": "models/장난감/레고_코인/export.py",
+   "status": "ok",
+   "duration": 2.07,
+   "shapes": [
+    {
+     "key": "models/장난감/레고_코인/export.py:export_step:coin.step#0",
+     "kind": "export_step",
+     "label": "coin.step",
+     "source": "models/장난감/레고_코인/export.py",
+     "type": "shape",
+     "volume": 1192.517678974925,
+     "area": 669.4576048461358,
+     "bbox_min": [
+      -7.85,
+      -7.85,
+      0.0
+     ],
+     "bbox_max": [
+      7.85,
+      7.85,
+      6.2
+     ],
+     "bbox_size": [
+      15.7,
+      15.7,
+      6.2
+     ],
+     "center": [
+      -1.0963348022835264e-15,
+      3.262780376858753e-17,
+      3.0999999999999996
+     ],
+     "solids": 1,
+     "faces": 5,
+     "edges": 7,
+     "vertices": 4,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.레고_코인.params",
+   "file": "models/장난감/레고_코인/params.py",
+   "status": "no-shape",
+   "duration": 1.92,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.호박등_커버.model",
+   "file": "models/장난감/호박등_커버/model.py",
+   "status": "ok",
+   "duration": 15.7,
+   "shapes": [
+    {
+     "key": "models/장난감/호박등_커버/model.py:finalize_mesh:#0",
+     "kind": "finalize_mesh",
+     "label": "",
+     "source": "models/장난감/호박등_커버/model.py",
+     "type": "mesh",
+     "volume": 13109.070877616274,
+     "area": 21826.179515262942,
+     "bbox_min": [
+      -34.852561950683594,
+      -34.561798095703125,
+      -0.025892235338687897
+     ],
+     "bbox_max": [
+      35.05296325683594,
+      35.35358428955078,
+      45.16212844848633
+     ],
+     "bbox_size": [
+      69.90552520751953,
+      69.9153823852539,
+      45.188020683825016
+     ],
+     "triangles": 694296,
+     "is_watertight": true,
+     "bodies": 1
+    }
+   ],
+   "other_writes": [
+    "models/장난감/호박등_커버/work/maps.npz"
+   ]
+  },
+  {
+   "module": "models.장난감.호박등_커버.model_v2",
+   "file": "models/장난감/호박등_커버/model_v2.py",
+   "status": "ok",
+   "duration": 16.66,
+   "shapes": [
+    {
+     "key": "models/장난감/호박등_커버/model.py:finalize_mesh:_v2#0",
+     "kind": "finalize_mesh",
+     "label": "_v2",
+     "source": "models/장난감/호박등_커버/model.py",
+     "type": "mesh",
+     "volume": 13995.79423169487,
+     "area": 23464.58346773249,
+     "bbox_min": [
+      -34.85274887084961,
+      -34.5596809387207,
+      -0.025892235338687897
+     ],
+     "bbox_max": [
+      35.05288314819336,
+      35.353492736816406,
+      49.962127685546875
+     ],
+     "bbox_size": [
+      69.90563201904297,
+      69.91317367553711,
+      49.98801992088556
+     ],
+     "triangles": 745440,
+     "is_watertight": true,
+     "bodies": 1
+    }
+   ],
+   "other_writes": [
+    "models/장난감/호박등_커버/work/maps_v2.npz"
+   ]
+  },
+  {
+   "module": "models.장난감.호박등_커버.model_v3",
+   "file": "models/장난감/호박등_커버/model_v3.py",
+   "status": "ok",
+   "duration": 18.81,
+   "shapes": [
+    {
+     "key": "models/장난감/호박등_커버/model.py:finalize_mesh:_v3#0",
+     "kind": "finalize_mesh",
+     "label": "_v3",
+     "source": "models/장난감/호박등_커버/model.py",
+     "type": "mesh",
+     "volume": 17586.59649700586,
+     "area": 27903.501980539502,
+     "bbox_min": [
+      -38.702693939208984,
+      -38.40985107421875,
+      -0.025892524048686028
+     ],
+     "bbox_max": [
+      38.7038459777832,
+      39.22641372680664,
+      49.962127685546875
+     ],
+     "bbox_size": [
+      77.40653991699219,
+      77.63626480102539,
+      49.98802020959556
+     ],
+     "triangles": 877784,
+     "is_watertight": true,
+     "bodies": 1
+    }
+   ],
+   "other_writes": [
+    "models/장난감/호박등_커버/work/maps_v3.npz"
+   ]
+  },
+  {
+   "module": "models.장난감.호박등_커버.model_v4",
+   "file": "models/장난감/호박등_커버/model_v4.py",
+   "status": "ok",
+   "duration": 18.86,
+   "shapes": [
+    {
+     "key": "models/장난감/호박등_커버/model.py:finalize_mesh:_v4#0",
+     "kind": "finalize_mesh",
+     "label": "_v4",
+     "source": "models/장난감/호박등_커버/model.py",
+     "type": "mesh",
+     "volume": 17575.236447392956,
+     "area": 29070.821148952662,
+     "bbox_min": [
+      -38.35249710083008,
+      -38.06007766723633,
+      -0.023808833211660385
+     ],
+     "bbox_max": [
+      38.452293395996094,
+      38.752620697021484,
+      52.662254333496094
+     ],
+     "bbox_size": [
+      76.80479049682617,
+      76.81269836425781,
+      52.686063166707754
+     ],
+     "triangles": 944188,
+     "is_watertight": true,
+     "bodies": 1
+    }
+   ],
+   "other_writes": [
+    "models/장난감/호박등_커버/work/maps_v4.npz"
+   ]
+  },
+  {
+   "module": "models.장난감.호박등_커버.model_v5",
+   "file": "models/장난감/호박등_커버/model_v5.py",
+   "status": "ok",
+   "duration": 17.65,
+   "shapes": [
+    {
+     "key": "models/장난감/호박등_커버/model.py:finalize_mesh:_v5#0",
+     "kind": "finalize_mesh",
+     "label": "_v5",
+     "source": "models/장난감/호박등_커버/model.py",
+     "type": "mesh",
+     "volume": 17583.401629055395,
+     "area": 29089.353880091265,
+     "bbox_min": [
+      -38.35249710083008,
+      -38.06007766723633,
+      -0.023808833211660385
+     ],
+     "bbox_max": [
+      38.452293395996094,
+      39.05300521850586,
+      52.662254333496094
+     ],
+     "bbox_size": [
+      76.80479049682617,
+      77.11308288574219,
+      52.686063166707754
+     ],
+     "triangles": 945204,
+     "is_watertight": true,
+     "bodies": 1
+    }
+   ],
+   "other_writes": [
+    "models/장난감/호박등_커버/work/maps_v5.npz"
+   ]
+  },
+  {
+   "module": "models.장난감.호박등_커버.work.build",
+   "file": "models/장난감/호박등_커버/work/build.py",
+   "status": "ok",
+   "duration": 11.64,
+   "shapes": [
+    {
+     "key": "models/장난감/호박등_커버/work/build.py:mesh_file:pumpkin.stl#0",
+     "kind": "mesh_file",
+     "label": "pumpkin.stl",
+     "source": "models/장난감/호박등_커버/work/build.py",
+     "type": "mesh",
+     "volume": 13109.070877616274,
+     "area": 21826.179515262942,
+     "bbox_min": [
+      -34.852561950683594,
+      -34.561798095703125,
+      -0.025892235338687897
+     ],
+     "bbox_max": [
+      35.05296325683594,
+      35.35358428955078,
+      45.16212844848633
+     ],
+     "bbox_size": [
+      69.90552520751953,
+      69.9153823852539,
+      45.188020683825016
+     ],
+     "triangles": 694296,
+     "is_watertight": true,
+     "bodies": 1
+    }
+   ],
+   "other_writes": [
+    "models/장난감/호박등_커버/work/pumpkin.stl"
+   ]
+  },
+  {
+   "module": "models.장난감.호박등_커버.work.cavity",
+   "file": "models/장난감/호박등_커버/work/cavity.py",
+   "status": "no-shape",
+   "duration": 2.77,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.호박등_커버.work.maps",
+   "file": "models/장난감/호박등_커버/work/maps.py",
+   "status": "no-shape",
+   "duration": 3.32,
+   "shapes": [],
+   "other_writes": [
+    "models/장난감/호박등_커버/work/maps.npz"
+   ]
+  },
+  {
+   "module": "models.장난감.호박등_커버.work.render",
+   "file": "models/장난감/호박등_커버/work/render.py",
+   "status": "no-shape",
+   "duration": 2.32,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.호박등_커버.work.render2",
+   "file": "models/장난감/호박등_커버/work/render2.py",
+   "status": "no-shape",
+   "duration": 2.27,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.장난감.호박등_커버.work.rmap",
+   "file": "models/장난감/호박등_커버/work/rmap.py",
+   "status": "no-shape",
+   "duration": 260.82,
+   "shapes": [],
+   "other_writes": [
+    "models/장난감/호박등_커버/work/rmap.npz"
+   ]
+  },
+  {
+   "module": "models.주방.서랍손잡이.model",
+   "file": "models/주방/서랍손잡이/model.py",
+   "status": "ok",
+   "duration": 2.37,
+   "shapes": [
+    {
+     "key": "models/주방/서랍손잡이/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/주방/서랍손잡이/model.py",
+     "type": "shape",
+     "volume": 86776.63706143596,
+     "area": 38602.16980266463,
+     "bbox_min": [
+      -50.0,
+      -50.0,
+      -60.0
+     ],
+     "bbox_max": [
+      50.0,
+      19.05,
+      5.0
+     ],
+     "bbox_size": [
+      100.0,
+      69.05,
+      65.0
+     ],
+     "center": [
+      1.3415514333024372e-15,
+      -8.269609384227579,
+      -23.770809706252116
+     ],
+     "solids": 1,
+     "faces": 18,
+     "edges": 48,
+     "vertices": 32,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.assembly",
+   "file": "models/주방/식기_세척기_세제_커터/assembly.py",
+   "status": "ok",
+   "duration": 2.97,
+   "shapes": [
+    {
+     "key": "models/주방/식기_세척기_세제_커터/assembly.py:export_step:housing_L.step#0",
+     "kind": "export_step",
+     "label": "housing_L.step",
+     "source": "models/주방/식기_세척기_세제_커터/assembly.py",
+     "type": "shape",
+     "volume": 75110.94876807863,
+     "area": 24138.577656022964,
+     "bbox_min": [
+      -43.0,
+      -23.0,
+      -43.0
+     ],
+     "bbox_max": [
+      60.0,
+      5.265981236333618e-16,
+      82.0
+     ],
+     "bbox_size": [
+      103.0,
+      23.0,
+      125.0
+     ],
+     "center": [
+      -10.775911181072592,
+      -13.686424983323565,
+      0.16885078527204314
+     ],
+     "solids": 1,
+     "faces": 93,
+     "edges": 244,
+     "vertices": 163,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/assembly.py:export_step:housing_R.step#0",
+     "kind": "export_step",
+     "label": "housing_R.step",
+     "source": "models/주방/식기_세척기_세제_커터/assembly.py",
+     "type": "shape",
+     "volume": 74637.1961828882,
+     "area": 24635.34199054221,
+     "bbox_min": [
+      -43.0,
+      -1.7763568394002505e-15,
+      -43.0
+     ],
+     "bbox_max": [
+      60.0,
+      23.0,
+      82.0
+     ],
+     "bbox_size": [
+      103.0,
+      23.0,
+      125.0
+     ],
+     "center": [
+      -10.76392634441667,
+      13.62630340358962,
+      0.2920682603409688
+     ],
+     "solids": 1,
+     "faces": 90,
+     "edges": 238,
+     "vertices": 159,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/assembly.py:export_step:plunger.step#0",
+     "kind": "export_step",
+     "label": "plunger.step",
+     "source": "models/주방/식기_세척기_세제_커터/assembly.py",
+     "type": "shape",
+     "volume": 9268.72184211693,
+     "area": 6229.847453142083,
+     "bbox_min": [
+      -14.5,
+      -20.2,
+      20.0
+     ],
+     "bbox_max": [
+      14.5,
+      20.200000000000003,
+      50.0
+     ],
+     "bbox_size": [
+      29.0,
+      40.400000000000006,
+      30.0
+     ],
+     "center": [
+      2.2998081543392693e-17,
+      -0.035027523808595716,
+      40.840582075824194
+     ],
+     "solids": 1,
+     "faces": 28,
+     "edges": 68,
+     "vertices": 44,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/assembly.py:export_step:lever.step#0",
+     "kind": "export_step",
+     "label": "lever.step",
+     "source": "models/주방/식기_세척기_세제_커터/assembly.py",
+     "type": "shape",
+     "volume": 23061.74532768069,
+     "area": 7248.867425495624,
+     "bbox_min": [
+      -42.0,
+      -9.0,
+      50.0
+     ],
+     "bbox_max": [
+      55.0,
+      9.000000000000002,
+      77.0
+     ],
+     "bbox_size": [
+      97.0,
+      18.0,
+      27.0
+     ],
+     "center": [
+      7.234523480258408,
+      1.9371107186430721e-16,
+      69.58598154261192
+     ],
+     "solids": 1,
+     "faces": 11,
+     "edges": 27,
+     "vertices": 18,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/assembly.py:export_step:pin.step#0",
+     "kind": "export_step",
+     "label": "pin.step",
+     "source": "models/주방/식기_세척기_세제_커터/assembly.py",
+     "type": "shape",
+     "volume": 67.85840131753952,
+     "area": 104.61503536454012,
+     "bbox_min": [
+      -1.5,
+      -4.8,
+      -1.500000000000001
+     ],
+     "bbox_max": [
+      1.5,
+      4.8,
+      1.500000000000001
+     ],
+     "bbox_size": [
+      3.0,
+      9.6,
+      3.000000000000002
+     ],
+     "center": [
+      -1.0470961914283185e-16,
+      0.0,
+      1.757804276018405e-17
+     ],
+     "solids": 1,
+     "faces": 3,
+     "edges": 3,
+     "vertices": 2,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/assembly.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/주방/식기_세척기_세제_커터/assembly.py",
+     "type": "shape",
+     "volume": 184421.86053130383,
+     "area": 67122.4942033163,
+     "bbox_min": [
+      -43.0,
+      -23.0,
+      -43.0
+     ],
+     "bbox_max": [
+      60.0,
+      23.0,
+      82.0
+     ],
+     "bbox_size": [
+      103.0,
+      46.0,
+      125.0
+     ],
+     "center": [
+      -8.01938925590721,
+      -0.03610825369589303,
+      11.555505389699995
+     ],
+     "solids": 8,
+     "faces": 245,
+     "edges": 617,
+     "vertices": 408,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.housing",
+   "file": "models/주방/식기_세척기_세제_커터/housing.py",
+   "status": "ok",
+   "duration": 2.47,
+   "shapes": [
+    {
+     "key": "models/주방/식기_세척기_세제_커터/housing.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/주방/식기_세척기_세제_커터/housing.py",
+     "type": "shape",
+     "volume": 149748.14495096702,
+     "area": 44759.87306655815,
+     "bbox_min": [
+      -43.0,
+      -23.0,
+      -43.0
+     ],
+     "bbox_max": [
+      60.0,
+      23.0,
+      82.0
+     ],
+     "bbox_size": [
+      103.0,
+      46.0,
+      125.0
+     ],
+     "center": [
+      -10.769937720733559,
+      -0.07326491665645837,
+      0.23026461355614672
+     ],
+     "solids": 1,
+     "faces": 117,
+     "edges": 293,
+     "vertices": 196,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.lever",
+   "file": "models/주방/식기_세척기_세제_커터/lever.py",
+   "status": "ok",
+   "duration": 2.12,
+   "shapes": [
+    {
+     "key": "models/주방/식기_세척기_세제_커터/lever.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/주방/식기_세척기_세제_커터/lever.py",
+     "type": "shape",
+     "volume": 23061.74532768069,
+     "area": 7248.867425495624,
+     "bbox_min": [
+      -42.0,
+      -9.0,
+      50.0
+     ],
+     "bbox_max": [
+      55.0,
+      9.000000000000002,
+      77.0
+     ],
+     "bbox_size": [
+      97.0,
+      18.0,
+      27.0
+     ],
+     "center": [
+      7.234523480258408,
+      1.9371107186430721e-16,
+      69.58598154261192
+     ],
+     "solids": 1,
+     "faces": 11,
+     "edges": 27,
+     "vertices": 18,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.params",
+   "file": "models/주방/식기_세척기_세제_커터/params.py",
+   "status": "no-shape",
+   "duration": 1.97,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.plunger",
+   "file": "models/주방/식기_세척기_세제_커터/plunger.py",
+   "status": "ok",
+   "duration": 2.07,
+   "shapes": [
+    {
+     "key": "models/주방/식기_세척기_세제_커터/plunger.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/주방/식기_세척기_세제_커터/plunger.py",
+     "type": "shape",
+     "volume": 9776.785342116931,
+     "area": 7753.8474531420825,
+     "bbox_min": [
+      -14.5,
+      -20.2,
+      17.0
+     ],
+     "bbox_max": [
+      14.5,
+      20.200000000000003,
+      50.0
+     ],
+     "bbox_size": [
+      29.0,
+      40.400000000000006,
+      33.0
+     ],
+     "center": [
+      5.029215186180249e-16,
+      -0.033207272496964126,
+      40.30878795694514
+     ],
+     "solids": 1,
+     "faces": 38,
+     "edges": 100,
+     "vertices": 64,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.print_layout",
+   "file": "models/주방/식기_세척기_세제_커터/print_layout.py",
+   "status": "ok",
+   "duration": 2.62,
+   "shapes": [
+    {
+     "key": "models/주방/식기_세척기_세제_커터/print_layout.py:export_step:print_layout.step#0",
+     "kind": "export_step",
+     "label": "print_layout.step",
+     "source": "models/주방/식기_세척기_세제_커터/print_layout.py",
+     "type": "shape",
+     "volume": 182214.3289233996,
+     "area": 62461.86459593201,
+     "bbox_min": [
+      0.0,
+      -1.9984014443252818e-15,
+      -1.7763568394002505e-15
+     ],
+     "bbox_max": [
+      214.0,
+      173.4,
+      30.000000000000007
+     ],
+     "bbox_size": [
+      214.0,
+      173.4,
+      30.000000000000007
+     ],
+     "center": [
+      84.37530138639696,
+      77.33407350557701,
+      9.084125135647762
+     ],
+     "solids": 6,
+     "faces": 228,
+     "edges": 583,
+     "vertices": 388,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.v2.assembly",
+   "file": "models/주방/식기_세척기_세제_커터/v2/assembly.py",
+   "status": "ok",
+   "duration": 16.25,
+   "shapes": [
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/assembly.py:export_step:v2_lower.step#0",
+     "kind": "export_step",
+     "label": "v2_lower.step",
+     "source": "models/주방/식기_세척기_세제_커터/v2/assembly.py",
+     "type": "shape",
+     "volume": 95482.56066652089,
+     "area": 30079.8406795605,
+     "bbox_min": [
+      -58.0,
+      -22.5,
+      -8.0
+     ],
+     "bbox_max": [
+      52.0,
+      22.5,
+      58.0
+     ],
+     "bbox_size": [
+      110.0,
+      45.0,
+      66.0
+     ],
+     "center": [
+      -17.002637483209874,
+      5.572267823811281e-16,
+      9.074378057473872
+     ],
+     "solids": 1,
+     "faces": 72,
+     "edges": 190,
+     "vertices": 128,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/assembly.py:export_step:v2_upper.step#0",
+     "kind": "export_step",
+     "label": "v2_upper.step",
+     "source": "models/주방/식기_세척기_세제_커터/v2/assembly.py",
+     "type": "shape",
+     "volume": 17883.907943301183,
+     "area": 9420.525238791088,
+     "bbox_min": [
+      -27.50000000000003,
+      -22.5,
+      34.0
+     ],
+     "bbox_max": [
+      24.0,
+      22.5,
+      65.0
+     ],
+     "bbox_size": [
+      51.50000000000003,
+      45.0,
+      31.0
+     ],
+     "center": [
+      -1.5105389787052712,
+      6.587373741942808e-16,
+      48.05160211186279
+     ],
+     "solids": 1,
+     "faces": 45,
+     "edges": 130,
+     "vertices": 86,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/assembly.py:export_step:v2_carrier.step#0",
+     "kind": "export_step",
+     "label": "v2_carrier.step",
+     "source": "models/주방/식기_세척기_세제_커터/v2/assembly.py",
+     "type": "shape",
+     "volume": 5587.938375158042,
+     "area": 5461.565855854157,
+     "bbox_min": [
+      -5.0,
+      -19.5,
+      5.0
+     ],
+     "bbox_max": [
+      5.0,
+      19.5,
+      56.0
+     ],
+     "bbox_size": [
+      10.0,
+      39.0,
+      51.0
+     ],
+     "center": [
+      -2.2888171602858944e-17,
+      -0.012682351744438321,
+      32.12559322077044
+     ],
+     "solids": 1,
+     "faces": 25,
+     "edges": 69,
+     "vertices": 46,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/assembly.py:export_step:v2_flap.step#0",
+     "kind": "export_step",
+     "label": "v2_flap.step",
+     "source": "models/주방/식기_세척기_세제_커터/v2/assembly.py",
+     "type": "shape",
+     "volume": 15219.909888088381,
+     "area": 8146.865856458627,
+     "bbox_min": [
+      6.0,
+      -19.0,
+      -1.0
+     ],
+     "bbox_max": [
+      27.5,
+      19.0,
+      76.0
+     ],
+     "bbox_size": [
+      21.5,
+      38.0,
+      77.0
+     ],
+     "center": [
+      19.207716132954843,
+      -6.257496821781688e-16,
+      45.32309593535895
+     ],
+     "solids": 1,
+     "faces": 119,
+     "edges": 351,
+     "vertices": 234,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/assembly.py:export_step:v2_lid.step#0",
+     "kind": "export_step",
+     "label": "v2_lid.step",
+     "source": "models/주방/식기_세척기_세제_커터/v2/assembly.py",
+     "type": "shape",
+     "volume": 16781.235625477893,
+     "area": 9766.07120031326,
+     "bbox_min": [
+      -56.0,
+      -14.5,
+      38.0
+     ],
+     "bbox_max": [
+      50.0,
+      14.5,
+      58.0
+     ],
+     "bbox_size": [
+      106.0,
+      29.0,
+      20.0
+     ],
+     "center": [
+      1.6309255154798419,
+      -2.096751220239072e-15,
+      50.669067217148594
+     ],
+     "solids": 1,
+     "faces": 30,
+     "edges": 84,
+     "vertices": 54,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/assembly.py:export_step:v2_drawer.step#0",
+     "kind": "export_step",
+     "label": "v2_drawer.step",
+     "source": "models/주방/식기_세척기_세제_커터/v2/assembly.py",
+     "type": "shape",
+     "volume": 7701.984,
+     "area": 5552.72,
+     "bbox_min": [
+      -22.200000000000003,
+      -15.7,
+      -3.7
+     ],
+     "bbox_max": [
+      30.999999999999996,
+      15.7,
+      19.5
+     ],
+     "bbox_size": [
+      53.2,
+      31.4,
+      23.2
+     ],
+     "center": [
+      6.0088952404990685,
+      5.302836636858043e-16,
+      4.5388217633274754
+     ],
+     "solids": 1,
+     "faces": 20,
+     "edges": 54,
+     "vertices": 36,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/assembly.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/주방/식기_세척기_세제_커터/v2/assembly.py",
+     "type": "shape",
+     "volume": 161201.1635425134,
+     "area": 73812.90532372872,
+     "bbox_min": [
+      -58.86355189768553,
+      -22.5,
+      -8.0
+     ],
+     "bbox_max": [
+      61.0,
+      22.5,
+      111.92648667900595
+     ],
+     "bbox_size": [
+      119.86355189768554,
+      45.0,
+      119.92648667900595
+     ],
+     "center": [
+      -7.687474326665102,
+      -0.00043962585903744824,
+      28.783237945699828
+     ],
+     "solids": 12,
+     "faces": 338,
+     "edges": 923,
+     "vertices": 614,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.v2.base",
+   "file": "models/주방/식기_세척기_세제_커터/v2/base.py",
+   "status": "ok",
+   "duration": 2.52,
+   "shapes": [
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/base.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/주방/식기_세척기_세제_커터/v2/base.py",
+     "type": "shape",
+     "volume": 113366.468609822,
+     "area": 37727.91954050257,
+     "bbox_min": [
+      -58.0,
+      -22.5,
+      -8.0
+     ],
+     "bbox_max": [
+      52.0,
+      22.5,
+      65.0
+     ],
+     "bbox_size": [
+      110.0,
+      45.0,
+      73.0
+     ],
+     "center": [
+      -14.55871145375334,
+      -2.727686611347831e-16,
+      15.223154635081077
+     ],
+     "solids": 1,
+     "faces": 105,
+     "edges": 278,
+     "vertices": 186,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.v2.carrier",
+   "file": "models/주방/식기_세척기_세제_커터/v2/carrier.py",
+   "status": "no-shape",
+   "duration": 1.97,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.v2.check",
+   "file": "models/주방/식기_세척기_세제_커터/v2/check.py",
+   "status": "ok",
+   "duration": 40.52,
+   "shapes": [
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/check.py:export_step:v2_section_closed.step#0",
+     "kind": "export_step",
+     "label": "v2_section_closed.step",
+     "source": "models/주방/식기_세척기_세제_커터/v2/check.py",
+     "type": "shape",
+     "volume": 80442.33507626037,
+     "area": 39856.22816778239,
+     "bbox_min": [
+      -58.0,
+      -22.5,
+      -8.0
+     ],
+     "bbox_max": [
+      52.0,
+      8.881784197001252e-16,
+      76.0
+     ],
+     "bbox_size": [
+      110.0,
+      22.5,
+      84.0
+     ],
+     "center": [
+      -8.172825555364806,
+      -11.747697362852456,
+      22.17106535830761
+     ],
+     "solids": 11,
+     "faces": 279,
+     "edges": 760,
+     "vertices": 506,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/check.py:export_step:v2_section_contact.step#0",
+     "kind": "export_step",
+     "label": "v2_section_contact.step",
+     "source": "models/주방/식기_세척기_세제_커터/v2/check.py",
+     "type": "shape",
+     "volume": 80520.88154304246,
+     "area": 40080.64664430264,
+     "bbox_min": [
+      -58.0,
+      -22.5,
+      -8.0
+     ],
+     "bbox_max": [
+      52.0,
+      8.881784197001252e-16,
+      86.43957255318261
+     ],
+     "bbox_size": [
+      110.0,
+      22.5,
+      94.43957255318261
+     ],
+     "center": [
+      -8.421447413692379,
+      -11.740627382876495,
+      24.39513689398242
+     ],
+     "solids": 11,
+     "faces": 279,
+     "edges": 760,
+     "vertices": 506,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/check.py:export_step:v2_section_open.step#0",
+     "kind": "export_step",
+     "label": "v2_section_open.step",
+     "source": "models/주방/식기_세척기_세제_커터/v2/check.py",
+     "type": "shape",
+     "volume": 80602.40827125685,
+     "area": 40313.58015348665,
+     "bbox_min": [
+      -58.86355189768553,
+      -22.5,
+      -8.0
+     ],
+     "bbox_max": [
+      61.0,
+      8.881784197001252e-16,
+      111.92648667900596
+     ],
+     "bbox_size": [
+      119.86355189768554,
+      22.5,
+      119.92648667900596
+     ],
+     "center": [
+      -7.6873001237825385,
+      -11.733303722536714,
+      28.783682157035116
+     ],
+     "solids": 11,
+     "faces": 279,
+     "edges": 760,
+     "vertices": 506,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/check.py:export_step:v2_section_open_drawer_in.step#0",
+     "kind": "export_step",
+     "label": "v2_section_open_drawer_in.step",
+     "source": "models/주방/식기_세척기_세제_커터/v2/check.py",
+     "type": "shape",
+     "volume": 80602.40827125685,
+     "area": 40313.58015348665,
+     "bbox_min": [
+      -58.86355189768553,
+      -22.5,
+      -8.0
+     ],
+     "bbox_max": [
+      52.0,
+      8.881784197001252e-16,
+      111.92648667900596
+     ],
+     "bbox_size": [
+      110.86355189768554,
+      22.5,
+      119.92648667900596
+     ],
+     "center": [
+      -9.120629009083357,
+      -11.733303722536721,
+      28.783682157035155
+     ],
+     "solids": 11,
+     "faces": 279,
+     "edges": 760,
+     "vertices": 506,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/v2/check.py:export_step:v2_section_half_drawer.step#0",
+     "kind": "export_step",
+     "label": "v2_section_half_drawer.step",
+     "source": "models/주방/식기_세척기_세제_커터/v2/check.py",
+     "type": "shape",
+     "volume": 80520.88154304246,
+     "area": 40080.64664430264,
+     "bbox_min": [
+      -58.0,
+      -22.5,
+      -8.0
+     ],
+     "bbox_max": [
+      52.0,
+      8.881784197001252e-16,
+      86.43957255318261
+     ],
+     "bbox_size": [
+      110.0,
+      22.5,
+      94.43957255318261
+     ],
+     "center": [
+      -7.847535366103853,
+      -11.740627382876463,
+      24.395136893982407
+     ],
+     "solids": 11,
+     "faces": 279,
+     "edges": 760,
+     "vertices": 506,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.v2.common",
+   "file": "models/주방/식기_세척기_세제_커터/v2/common.py",
+   "status": "no-shape",
+   "duration": 1.97,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.v2.drawer",
+   "file": "models/주방/식기_세척기_세제_커터/v2/drawer.py",
+   "status": "no-shape",
+   "duration": 2.02,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.v2.flap",
+   "file": "models/주방/식기_세척기_세제_커터/v2/flap.py",
+   "status": "no-shape",
+   "duration": 1.97,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.v2.lid",
+   "file": "models/주방/식기_세척기_세제_커터/v2/lid.py",
+   "status": "no-shape",
+   "duration": 2.02,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.v2.params",
+   "file": "models/주방/식기_세척기_세제_커터/v2/params.py",
+   "status": "no-shape",
+   "duration": 2.02,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기_세척기_세제_커터.work.section",
+   "file": "models/주방/식기_세척기_세제_커터/work/section.py",
+   "status": "ok",
+   "duration": 3.63,
+   "shapes": [
+    {
+     "key": "models/주방/식기_세척기_세제_커터/work/section.py:export_step:section_rest.step#0",
+     "kind": "export_step",
+     "label": "section_rest.step",
+     "source": "models/주방/식기_세척기_세제_커터/work/section.py",
+     "type": "shape",
+     "volume": 92338.70695758963,
+     "area": 34972.814009219095,
+     "bbox_min": [
+      -43.0,
+      -23.0,
+      -43.0
+     ],
+     "bbox_max": [
+      60.0,
+      5.884182030513329e-16,
+      82.0
+     ],
+     "bbox_size": [
+      103.0,
+      23.0,
+      125.0
+     ],
+     "center": [
+      -7.998851845622836,
+      -12.195047219481458,
+      11.402647293650409
+     ],
+     "solids": 7,
+     "faces": 155,
+     "edges": 392,
+     "vertices": 261,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/work/section.py:export_step:section_pressed.step#0",
+     "kind": "export_step",
+     "label": "section_pressed.step",
+     "source": "models/주방/식기_세척기_세제_커터/work/section.py",
+     "type": "shape",
+     "volume": 92049.74326531244,
+     "area": 34096.80345985568,
+     "bbox_min": [
+      -43.79783591660049,
+      -23.0,
+      -43.0
+     ],
+     "bbox_max": [
+      60.0,
+      5.884182030513329e-16,
+      82.0
+     ],
+     "bbox_size": [
+      103.79783591660049,
+      23.0,
+      125.0
+     ],
+     "center": [
+      -8.802293697593488,
+      -12.22601323601689,
+      7.848511733709184
+     ],
+     "solids": 7,
+     "faces": 155,
+     "edges": 392,
+     "vertices": 261,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/work/section.py:export_step:half_L.step#0",
+     "kind": "export_step",
+     "label": "half_L.step",
+     "source": "models/주방/식기_세척기_세제_커터/work/section.py",
+     "type": "shape",
+     "volume": 75110.94876807863,
+     "area": 24138.577656022964,
+     "bbox_min": [
+      -43.0,
+      -23.0,
+      -43.0
+     ],
+     "bbox_max": [
+      60.0,
+      5.265981236333618e-16,
+      82.0
+     ],
+     "bbox_size": [
+      103.0,
+      23.0,
+      125.0
+     ],
+     "center": [
+      -10.775911181072592,
+      -13.686424983323565,
+      0.16885078527204314
+     ],
+     "solids": 1,
+     "faces": 93,
+     "edges": 244,
+     "vertices": 163,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기_세척기_세제_커터/work/section.py:export_step:half_R.step#0",
+     "kind": "export_step",
+     "label": "half_R.step",
+     "source": "models/주방/식기_세척기_세제_커터/work/section.py",
+     "type": "shape",
+     "volume": 74637.1961828882,
+     "area": 24635.34199054221,
+     "bbox_min": [
+      -43.0,
+      -1.7763568394002505e-15,
+      -43.0
+     ],
+     "bbox_max": [
+      60.0,
+      23.0,
+      82.0
+     ],
+     "bbox_size": [
+      103.0,
+      23.0,
+      125.0
+     ],
+     "center": [
+      -10.76392634441667,
+      13.62630340358962,
+      0.2920682603409688
+     ],
+     "solids": 1,
+     "faces": 90,
+     "edges": 238,
+     "vertices": 159,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기세척기관_싱크대커버.cover",
+   "file": "models/주방/식기세척기관_싱크대커버/cover.py",
+   "status": "ok",
+   "duration": 4.13,
+   "shapes": [
+    {
+     "key": "models/주방/식기세척기관_싱크대커버/cover.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/주방/식기세척기관_싱크대커버/cover.py",
+     "type": "shape",
+     "volume": 35885.76017374512,
+     "area": 40400.1071997523,
+     "bbox_min": [
+      -45.0,
+      -45.0,
+      -15.5000001
+     ],
+     "bbox_max": [
+      57.980762213533154,
+      45.0,
+      61.500000100000015
+     ],
+     "bbox_size": [
+      102.98076221353315,
+      90.0,
+      77.00000020000002
+     ],
+     "center": [
+      10.070794506453943,
+      -0.003384303091476907,
+      14.15358191745621
+     ],
+     "solids": 3,
+     "faces": 76,
+     "edges": 178,
+     "vertices": 113,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기세척기관_싱크대커버.export",
+   "file": "models/주방/식기세척기관_싱크대커버/export.py",
+   "status": "ok",
+   "duration": 6.65,
+   "shapes": [
+    {
+     "key": "models/주방/식기세척기관_싱크대커버/export.py:export_step:cover.step#0",
+     "kind": "export_step",
+     "label": "cover.step",
+     "source": "models/주방/식기세척기관_싱크대커버/export.py",
+     "type": "shape",
+     "volume": 24889.51740829396,
+     "area": 24909.298018094512,
+     "bbox_min": [
+      -27.0,
+      -27.0,
+      -15.5000001
+     ],
+     "bbox_max": [
+      57.980762213533154,
+      27.0,
+      61.500000100000015
+     ],
+     "bbox_size": [
+      84.98076221353315,
+      54.0,
+      77.00000020000002
+     ],
+     "center": [
+      14.520178081099003,
+      0.01249945081574282,
+      22.04247864463334
+     ],
+     "solids": 1,
+     "faces": 39,
+     "edges": 83,
+     "vertices": 51,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기세척기관_싱크대커버/export.py:export_step:nut.step#0",
+     "kind": "export_step",
+     "label": "nut.step",
+     "source": "models/주방/식기세척기관_싱크대커버/export.py",
+     "type": "shape",
+     "volume": 5413.828969562943,
+     "area": 3944.2780824701977,
+     "bbox_min": [
+      -20.70833343333343,
+      -20.708333433333472,
+      -1e-07
+     ],
+     "bbox_max": [
+      20.708333433333276,
+      20.708333433333472,
+      11.00000010000005
+     ],
+     "bbox_size": [
+      41.4166668666667,
+      41.416666866666944,
+      11.000000200000049
+     ],
+     "center": [
+      -0.0003872437956439195,
+      -0.07989783792676473,
+      5.495087384987175
+     ],
+     "solids": 1,
+     "faces": 33,
+     "edges": 89,
+     "vertices": 58,
+     "is_valid": true
+    },
+    {
+     "key": "models/주방/식기세척기관_싱크대커버/export.py:export_step:assembly.step#0",
+     "kind": "export_step",
+     "label": "assembly.step",
+     "source": "models/주방/식기세척기관_싱크대커버/export.py",
+     "type": "shape",
+     "volume": 30303.346377856902,
+     "area": 28853.576100564722,
+     "bbox_min": [
+      -27.0,
+      -27.0,
+      -15.5000001
+     ],
+     "bbox_max": [
+      57.980762213533154,
+      27.0,
+      61.500000100000015
+     ],
+     "bbox_size": [
+      84.98076221353315,
+      54.0,
+      77.00000020000002
+     ],
+     "center": [
+      11.926013419636735,
+      -0.004007752264982754,
+      16.85303154159854
+     ],
+     "solids": 2,
+     "faces": 72,
+     "edges": 172,
+     "vertices": 109,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.식기세척기관_싱크대커버.params",
+   "file": "models/주방/식기세척기관_싱크대커버/params.py",
+   "status": "no-shape",
+   "duration": 1.92,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.주방.정수기호스_안전클립.model",
+   "file": "models/주방/정수기호스_안전클립/model.py",
+   "status": "ok",
+   "duration": 2.12,
+   "shapes": [
+    {
+     "key": "models/주방/정수기호스_안전클립/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/주방/정수기호스_안전클립/model.py",
+     "type": "shape",
+     "volume": 157.65367943660084,
+     "area": 412.59544275770827,
+     "bbox_min": [
+      -7.199999999999999,
+      -6.5,
+      0.0
+     ],
+     "bbox_max": [
+      7.199999999999999,
+      11.2,
+      1.0
+     ],
+     "bbox_size": [
+      14.399999999999999,
+      17.7,
+      1.0
+     ],
+     "center": [
+      2.566131995205018e-15,
+      4.319017401554113,
+      0.4999999999999999
+     ],
+     "solids": 1,
+     "faces": 30,
+     "edges": 84,
+     "vertices": 56,
+     "is_valid": false
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.중문_손잡이_커버.assembly",
+   "file": "models/중문_손잡이_커버/assembly.py",
+   "status": "ok",
+   "duration": 4.57,
+   "shapes": [
+    {
+     "key": "models/중문_손잡이_커버/assembly.py:finalize:_left#0",
+     "kind": "finalize",
+     "label": "_left",
+     "source": "models/중문_손잡이_커버/assembly.py",
+     "type": "shape",
+     "volume": 69097.83982755126,
+     "area": 20026.536716319784,
+     "bbox_min": [
+      -20.825000100000004,
+      0.7999998999999998,
+      -11.000000110941562
+     ],
+     "bbox_max": [
+      1.0000004748285098e-07,
+      78.40000010000003,
+      75.6500001
+     ],
+     "bbox_size": [
+      20.82500020000005,
+      77.60000020000003,
+      86.65000021094156
+     ],
+     "center": [
+      -11.893367788819166,
+      43.88833581390749,
+      30.96461168344999
+     ],
+     "solids": 1,
+     "faces": 42,
+     "edges": 106,
+     "vertices": 67,
+     "is_valid": true
+    },
+    {
+     "key": "models/중문_손잡이_커버/assembly.py:finalize:_right#0",
+     "kind": "finalize",
+     "label": "_right",
+     "source": "models/중문_손잡이_커버/assembly.py",
+     "type": "shape",
+     "volume": 69876.43323094936,
+     "area": 19587.02226278764,
+     "bbox_min": [
+      -1.0000007305267502e-07,
+      0.7999998999999962,
+      -11.000000110960688
+     ],
+     "bbox_max": [
+      20.825000100000004,
+      78.40000010000003,
+      75.6500001
+     ],
+     "bbox_size": [
+      20.825000200000076,
+      77.60000020000003,
+      86.65000021096068
+     ],
+     "center": [
+      11.981186447310108,
+      43.93909005045083,
+      31.117604496764155
+     ],
+     "solids": 1,
+     "faces": 54,
+     "edges": 113,
+     "vertices": 73,
+     "is_valid": true
+    },
+    {
+     "key": "models/중문_손잡이_커버/assembly.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/중문_손잡이_커버/assembly.py",
+     "type": "shape",
+     "volume": 987279.0568085006,
+     "area": 192294.9039791072,
+     "bbox_min": [
+      -52.825,
+      -12.0,
+      -40.0
+     ],
+     "bbox_max": [
+      52.825,
+      78.40000010000003,
+      400.0
+     ],
+     "bbox_size": [
+      105.65,
+      90.40000010000003,
+      440.0
+     ],
+     "center": [
+      0.01559494663411356,
+      16.75086353413978,
+      159.03187155570956
+     ],
+     "solids": 4,
+     "faces": 112,
+     "edges": 255,
+     "vertices": 164,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.중문_손잡이_커버.cover",
+   "file": "models/중문_손잡이_커버/cover.py",
+   "status": "no-shape",
+   "duration": 1.97,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.중문_손잡이_커버.handle",
+   "file": "models/중문_손잡이_커버/handle.py",
+   "status": "ok",
+   "duration": 2.02,
+   "shapes": [
+    {
+     "key": "models/중문_손잡이_커버/handle.py:finalize:_handle#0",
+     "kind": "finalize",
+     "label": "_handle",
+     "source": "models/중문_손잡이_커버/handle.py",
+     "type": "shape",
+     "volume": 848304.78375,
+     "area": 150049.655,
+     "bbox_min": [
+      -52.825,
+      -12.0,
+      -40.0
+     ],
+     "bbox_max": [
+      52.825,
+      66.4,
+      400.0
+     ],
+     "bbox_size": [
+      105.65,
+      78.4,
+      440.0
+     ],
+     "center": [
+      5.260328437783959e-16,
+      12.300862719149146,
+      180.00000000000006
+     ],
+     "solids": 1,
+     "faces": 14,
+     "edges": 36,
+     "vertices": 24,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.중문_손잡이_커버.plate",
+   "file": "models/중문_손잡이_커버/plate.py",
+   "status": "ok",
+   "duration": 6.29,
+   "shapes": [
+    {
+     "key": "models/중문_손잡이_커버/plate.py:finalize:_print#0",
+     "kind": "finalize",
+     "label": "_print",
+     "source": "models/중문_손잡이_커버/plate.py",
+     "type": "shape",
+     "volume": 138974.2730585006,
+     "area": 39613.55897910744,
+     "bbox_min": [
+      -6.077470925670262e-16,
+      -1.6365788271696354e-16,
+      0.0
+     ],
+     "bbox_max": [
+      188.30000042190224,
+      77.60000020000003,
+      20.825000200000083
+     ],
+     "bbox_size": [
+      188.30000042190224,
+      77.60000020000003,
+      20.825000200000083
+     ],
+     "center": [
+      94.36544216587303,
+      43.11385509683241,
+      11.937523115781916
+     ],
+     "solids": 2,
+     "faces": 96,
+     "edges": 219,
+     "vertices": 140,
+     "is_valid": true
+    },
+    {
+     "key": "models/중문_손잡이_커버/plate.py:export_stl:중문_손잡이_커버_print.stl#0",
+     "kind": "export_stl",
+     "label": "중문_손잡이_커버_print.stl",
+     "source": "models/중문_손잡이_커버/plate.py",
+     "type": "shape",
+     "volume": 138974.2730585006,
+     "area": 39613.55897910744,
+     "bbox_min": [
+      -6.077470925670262e-16,
+      -1.6365788271696354e-16,
+      0.0
+     ],
+     "bbox_max": [
+      188.30000042190224,
+      77.60000020000003,
+      20.825000200000083
+     ],
+     "bbox_size": [
+      188.30000042190224,
+      77.60000020000003,
+      20.825000200000083
+     ],
+     "center": [
+      94.36544216587303,
+      43.11385509683241,
+      11.937523115781916
+     ],
+     "solids": 2,
+     "faces": 96,
+     "edges": 219,
+     "vertices": 140,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.중문_손잡이_커버.work.compare",
+   "file": "models/중문_손잡이_커버/work/compare.py",
+   "status": "error",
+   "duration": 1.97,
+   "error": "NameError: name 'BULGE' is not defined",
+   "traceback": [
+    "  File \"models/_lib/regress.py\", line 175, in _child",
+    "    runpy.run_module(module, run_name=\"__main__\", alter_sys=True)",
+    "  File \"<frozen runpy>\", line 226, in run_module",
+    "  File \"<frozen runpy>\", line 98, in _run_module_code",
+    "  File \"<frozen runpy>\", line 88, in _run_code",
+    "  File \"models/중문_손잡이_커버/work/compare.py\", line 59, in <module>",
+    "    left, right = mod.make_halves()",
+    "                  ^^^^^^^^^^^^^^^^^",
+    "  File \"cover_opt1\", line 153, in make_halves",
+    "  File \"cover_opt1\", line 123, in make_block",
+    "  File \"cover_opt1\", line 106, in make_xz_body",
+    "NameError: name 'BULGE' is not defined"
+   ],
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.중문_손잡이_커버.work.pin_demo",
+   "file": "models/중문_손잡이_커버/work/pin_demo.py",
+   "status": "ok",
+   "duration": 3.92,
+   "shapes": [
+    {
+     "key": "models/중문_손잡이_커버/work/pin_demo.py:export_step:중문_손잡이_커버_pin_demo.step#0",
+     "kind": "export_step",
+     "label": "중문_손잡이_커버_pin_demo.step",
+     "source": "models/중문_손잡이_커버/work/pin_demo.py",
+     "type": "shape",
+     "volume": 138965.67301016784,
+     "area": 39852.51637032111,
+     "bbox_min": [
+      -32.825000100000004,
+      0.7999998999999962,
+      -11.000000110960686
+     ],
+     "bbox_max": [
+      32.825000100000004,
+      78.40000010000003,
+      75.6500001
+     ],
+     "bbox_size": [
+      65.65000020000001,
+      77.60000020000003,
+      86.65000021096068
+     ],
+     "center": [
+      0.1821810658329156,
+      43.91252219991336,
+      31.04194175216143
+     ],
+     "solids": 4,
+     "faces": 110,
+     "edges": 237,
+     "vertices": 152,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.집수리.bracket_base.model",
+   "file": "models/집수리/bracket_base/model.py",
+   "status": "ok",
+   "duration": 2.07,
+   "shapes": [
+    {
+     "key": "models/집수리/bracket_base/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/집수리/bracket_base/model.py",
+     "type": "shape",
+     "volume": 7562.390459150636,
+     "area": 3775.915329976574,
+     "bbox_min": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bbox_max": [
+      34.0,
+      24.0,
+      14.0000001
+     ],
+     "bbox_size": [
+      34.0,
+      24.0,
+      14.0000001
+     ],
+     "center": [
+      17.0,
+      12.000000000000004,
+      5.73515643367407
+     ],
+     "solids": 1,
+     "faces": 20,
+     "edges": 51,
+     "vertices": 34,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.집수리.drilling_base.model",
+   "file": "models/집수리/drilling_base/model.py",
+   "status": "ok",
+   "duration": 2.12,
+   "shapes": [
+    {
+     "key": "models/집수리/drilling_base/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/집수리/drilling_base/model.py",
+     "type": "shape",
+     "volume": 256720.00000000006,
+     "area": 48742.2741699797,
+     "bbox_min": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bbox_max": [
+      90.0,
+      180.0,
+      38.0
+     ],
+     "bbox_size": [
+      90.0,
+      180.0,
+      38.0
+     ],
+     "center": [
+      44.99999999999999,
+      89.99999999999997,
+      12.618365015061801
+     ],
+     "solids": 1,
+     "faces": 26,
+     "edges": 72,
+     "vertices": 48,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.집수리.groove_spacer.model",
+   "file": "models/집수리/groove_spacer/model.py",
+   "status": "ok",
+   "duration": 2.12,
+   "shapes": [
+    {
+     "key": "models/집수리/groove_spacer/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/집수리/groove_spacer/model.py",
+     "type": "shape",
+     "volume": 10087.048012652,
+     "area": 6541.642979282843,
+     "bbox_min": [
+      -8.326672684688674e-17,
+      0.0,
+      -8.326672684688674e-17
+     ],
+     "bbox_max": [
+      34.0,
+      24.0,
+      33.4
+     ],
+     "bbox_size": [
+      34.0,
+      24.0,
+      33.4
+     ],
+     "center": [
+      17.000000000000018,
+      12.0,
+      16.700000000000003
+     ],
+     "solids": 1,
+     "faces": 23,
+     "edges": 63,
+     "vertices": 42,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.cutlery_holder.assembly",
+   "file": "models/캠핑/cutlery_holder/assembly.py",
+   "status": "ok",
+   "duration": 12.31,
+   "shapes": [
+    {
+     "key": "models/캠핑/cutlery_holder/assembly.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/cutlery_holder/assembly.py",
+     "type": "shape",
+     "volume": 181963.44259609468,
+     "area": 127457.45367837319,
+     "bbox_min": [
+      -41.4,
+      -58.0000001,
+      -1e-07
+     ],
+     "bbox_max": [
+      41.4,
+      28.4,
+      257.4000001
+     ],
+     "bbox_size": [
+      82.8,
+      86.4000001,
+      257.4000002
+     ],
+     "center": [
+      -9.150133883395829e-09,
+      -17.44063637768601,
+      89.09531841234431
+     ],
+     "solids": 1,
+     "faces": 937,
+     "edges": 3060,
+     "vertices": 2032,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.cutlery_holder.export",
+   "file": "models/캠핑/cutlery_holder/export.py",
+   "status": "ok",
+   "duration": 12.16,
+   "shapes": [
+    {
+     "key": "models/캠핑/cutlery_holder/export.py:export_step:holder.step#0",
+     "kind": "export_step",
+     "label": "holder.step",
+     "source": "models/캠핑/cutlery_holder/export.py",
+     "type": "shape",
+     "volume": 92743.44259569046,
+     "area": 86984.78690253427,
+     "bbox_min": [
+      -41.4,
+      -28.4000001,
+      0.0
+     ],
+     "bbox_max": [
+      41.4,
+      28.4,
+      157.4
+     ],
+     "bbox_size": [
+      82.8,
+      56.8000001,
+      157.4
+     ],
+     "center": [
+      -1.753141446330353e-08,
+      -3.4860495504568645,
+      58.00646284981245
+     ],
+     "solids": 1,
+     "faces": 897,
+     "edges": 2940,
+     "vertices": 1956,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/cutlery_holder/export.py:export_step:hook.step#0",
+     "kind": "export_step",
+     "label": "hook.step",
+     "source": "models/캠핑/cutlery_holder/export.py",
+     "type": "shape",
+     "volume": 44610.0,
+     "area": 21051.22178222241,
+     "bbox_min": [
+      -10.0000001,
+      -58.0000001,
+      -1e-07
+     ],
+     "bbox_max": [
+      10.0000001,
+      -21.4,
+      257.4000001
+     ],
+     "bbox_size": [
+      20.0000002,
+      36.6000001,
+      257.4000002
+     ],
+     "center": [
+      -7.032955502687116e-16,
+      -31.94631248598969,
+      121.41192333557497
+     ],
+     "solids": 1,
+     "faces": 18,
+     "edges": 48,
+     "vertices": 32,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.cutlery_holder.holder",
+   "file": "models/캠핑/cutlery_holder/holder.py",
+   "status": "ok",
+   "duration": 10.69,
+   "shapes": [
+    {
+     "key": "models/캠핑/cutlery_holder/holder.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/cutlery_holder/holder.py",
+     "type": "shape",
+     "volume": 92743.44259569046,
+     "area": 86984.78690253427,
+     "bbox_min": [
+      -41.4,
+      -28.4000001,
+      0.0
+     ],
+     "bbox_max": [
+      41.4,
+      28.4,
+      157.4
+     ],
+     "bbox_size": [
+      82.8,
+      56.8000001,
+      157.4
+     ],
+     "center": [
+      -1.753141446330353e-08,
+      -3.4860495504568645,
+      58.00646284981245
+     ],
+     "solids": 1,
+     "faces": 897,
+     "edges": 2940,
+     "vertices": 1956,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.cutlery_holder.hook",
+   "file": "models/캠핑/cutlery_holder/hook.py",
+   "status": "ok",
+   "duration": 2.02,
+   "shapes": [
+    {
+     "key": "models/캠핑/cutlery_holder/hook.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/cutlery_holder/hook.py",
+     "type": "shape",
+     "volume": 44610.0,
+     "area": 21051.22178222241,
+     "bbox_min": [
+      -10.0000001,
+      -58.0000001,
+      -1e-07
+     ],
+     "bbox_max": [
+      10.0000001,
+      -21.4,
+      257.4000001
+     ],
+     "bbox_size": [
+      20.0000002,
+      36.6000001,
+      257.4000002
+     ],
+     "center": [
+      -7.032955502687116e-16,
+      -31.94631248598969,
+      121.41192333557497
+     ],
+     "solids": 1,
+     "faces": 18,
+     "edges": 48,
+     "vertices": 32,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.cutlery_holder.params",
+   "file": "models/캠핑/cutlery_holder/params.py",
+   "status": "no-shape",
+   "duration": 1.87,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.igt_assembly_jig.model",
+   "file": "models/캠핑/igt_assembly_jig/model.py",
+   "status": "ok",
+   "duration": 2.07,
+   "shapes": [
+    {
+     "key": "models/캠핑/igt_assembly_jig/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/igt_assembly_jig/model.py",
+     "type": "shape",
+     "volume": 25017.838567001345,
+     "area": 13685.892588935716,
+     "bbox_min": [
+      -6.106226635438361e-15,
+      -34.0,
+      0.0
+     ],
+     "bbox_max": [
+      25.0,
+      11.0,
+      120.0
+     ],
+     "bbox_size": [
+      25.000000000000007,
+      45.0,
+      120.0
+     ],
+     "center": [
+      8.538092609950285,
+      -7.306094202133534,
+      73.81171665101928
+     ],
+     "solids": 1,
+     "faces": 33,
+     "edges": 87,
+     "vertices": 55,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.igt_press_tool.model",
+   "file": "models/캠핑/igt_press_tool/model.py",
+   "status": "ok",
+   "duration": 2.07,
+   "shapes": [
+    {
+     "key": "models/캠핑/igt_press_tool/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/igt_press_tool/model.py",
+     "type": "shape",
+     "volume": 41530.66666666666,
+     "area": 13897.037805415734,
+     "bbox_min": [
+      -3.552713678800501e-15,
+      -3.552713678800501e-15,
+      -3.552713678800501e-15
+     ],
+     "bbox_max": [
+      85.0,
+      55.0,
+      28.0
+     ],
+     "bbox_size": [
+      85.0,
+      55.0,
+      28.000000000000004
+     ],
+     "center": [
+      42.49999999999999,
+      26.091402337228708,
+      22.405290869397707
+     ],
+     "solids": 1,
+     "faces": 20,
+     "edges": 50,
+     "vertices": 32,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.knife_cover.cover",
+   "file": "models/캠핑/knife_cover/cover.py",
+   "status": "ok",
+   "duration": 2.02,
+   "shapes": [
+    {
+     "key": "models/캠핑/knife_cover/cover.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/knife_cover/cover.py",
+     "type": "shape",
+     "volume": 15857.6,
+     "area": 21186.887661716242,
+     "bbox_min": [
+      -2.000000000000005,
+      -1.942890293094024e-16,
+      -5.9674487573602164e-15
+     ],
+     "bbox_max": [
+      2.0000000000000018,
+      140.0,
+      37.00000000000001
+     ],
+     "bbox_size": [
+      4.000000000000007,
+      140.0,
+      37.000000000000014
+     ],
+     "center": [
+      -8.457455187084988e-18,
+      70.3316433634346,
+      18.168239721017045
+     ],
+     "solids": 1,
+     "faces": 50,
+     "edges": 100,
+     "vertices": 52,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.modular_rack.assembly",
+   "file": "models/캠핑/modular_rack/assembly.py",
+   "status": "ok",
+   "duration": 3.37,
+   "shapes": [
+    {
+     "key": "models/캠핑/modular_rack/assembly.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/modular_rack/assembly.py",
+     "type": "shape",
+     "volume": 369346.16774999956,
+     "area": 239996.26592988396,
+     "bbox_min": [
+      -109.0,
+      -76.60000009999999,
+      -66.0000001
+     ],
+     "bbox_max": [
+      109.0,
+      39.0000001,
+      94.0000001
+     ],
+     "bbox_size": [
+      218.0,
+      115.60000019999998,
+      160.0000002
+     ],
+     "center": [
+      4.759475485988709,
+      -15.406659144306229,
+      11.093478157637305
+     ],
+     "solids": 1,
+     "faces": 206,
+     "edges": 572,
+     "vertices": 366,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.modular_rack.basket",
+   "file": "models/캠핑/modular_rack/basket.py",
+   "status": "ok",
+   "duration": 17.78,
+   "shapes": [
+    {
+     "key": "models/캠핑/modular_rack/basket.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/modular_rack/basket.py",
+     "type": "shape",
+     "volume": 218364.16008248038,
+     "area": 198956.7576883136,
+     "bbox_min": [
+      -34.7500001,
+      -39.0000001,
+      -1e-07
+     ],
+     "bbox_max": [
+      189.7500001,
+      39.0000001,
+      160.0000001
+     ],
+     "bbox_size": [
+      224.5000002,
+      78.0000002,
+      160.0000002
+     ],
+     "center": [
+      76.41663707016075,
+      6.930620772101668e-15,
+      53.58310161108936
+     ],
+     "solids": 2,
+     "faces": 1885,
+     "edges": 5607,
+     "vertices": 3728,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.modular_rack.bin",
+   "file": "models/캠핑/modular_rack/bin.py",
+   "status": "ok",
+   "duration": 2.17,
+   "shapes": [
+    {
+     "key": "models/캠핑/modular_rack/bin.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/modular_rack/bin.py",
+     "type": "shape",
+     "volume": 55716.66874999978,
+     "area": 53154.27166197193,
+     "bbox_min": [
+      -34.7500001,
+      -39.0000001,
+      -1e-07
+     ],
+     "bbox_max": [
+      34.7500001,
+      39.0000001,
+      80.0000001
+     ],
+     "bbox_size": [
+      69.5000002,
+      78.0000002,
+      80.00000019999999
+     ],
+     "center": [
+      4.180268498604285e-15,
+      3.3769376499070628e-15,
+      34.9085279480061
+     ],
+     "solids": 1,
+     "faces": 27,
+     "edges": 68,
+     "vertices": 44,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.modular_rack.export",
+   "file": "models/캠핑/modular_rack/export.py",
+   "status": "ok",
+   "duration": 19.64,
+   "shapes": [
+    {
+     "key": "models/캠핑/modular_rack/export.py:export_step:frame.step#0",
+     "kind": "export_step",
+     "label": "frame.step",
+     "source": "models/캠핑/modular_rack/export.py",
+     "type": "shape",
+     "volume": 148150.70524999982,
+     "area": 56383.924454782216,
+     "bbox_min": [
+      -109.0,
+      -47.0,
+      -1e-07
+     ],
+     "bbox_max": [
+      109.0,
+      39.0,
+      40.000000000000014
+     ],
+     "bbox_size": [
+      218.0,
+      86.0,
+      40.000000100000015
+     ],
+     "center": [
+      -2.1860919443806708e-14,
+      -16.789103423994685,
+      20.029439277677685
+     ],
+     "solids": 1,
+     "faces": 72,
+     "edges": 198,
+     "vertices": 128,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/modular_rack/export.py:export_step:hook.step#0",
+     "kind": "export_step",
+     "label": "hook.step",
+     "source": "models/캠핑/modular_rack/export.py",
+     "type": "shape",
+     "volume": 18890.0,
+     "area": 10626.023515325964,
+     "bbox_min": [
+      -10.0000001,
+      -76.60000009999999,
+      -1e-07
+     ],
+     "bbox_max": [
+      10.0000001,
+      -40.0,
+      94.0000001
+     ],
+     "bbox_size": [
+      20.0000002,
+      36.60000009999999,
+      94.00000019999999
+     ],
+     "center": [
+      -1.9868113977156428e-15,
+      -56.52149285336156,
+      44.72935415563791
+     ],
+     "solids": 1,
+     "faces": 18,
+     "edges": 48,
+     "vertices": 32,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/modular_rack/export.py:export_step:bin_1u.step#0",
+     "kind": "export_step",
+     "label": "bin_1u.step",
+     "source": "models/캠핑/modular_rack/export.py",
+     "type": "shape",
+     "volume": 55716.66874999978,
+     "area": 53154.27166197193,
+     "bbox_min": [
+      -34.7500001,
+      -39.0000001,
+      -1e-07
+     ],
+     "bbox_max": [
+      34.7500001,
+      39.0000001,
+      80.0000001
+     ],
+     "bbox_size": [
+      69.5000002,
+      78.0000002,
+      80.00000019999999
+     ],
+     "center": [
+      4.180268498604285e-15,
+      3.3769376499070628e-15,
+      34.9085279480061
+     ],
+     "solids": 1,
+     "faces": 27,
+     "edges": 68,
+     "vertices": 44,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/modular_rack/export.py:export_step:bin_2u.step#0",
+     "kind": "export_step",
+     "label": "bin_2u.step",
+     "source": "models/캠핑/modular_rack/export.py",
+     "type": "shape",
+     "volume": 92941.79374999988,
+     "area": 86648.32873158388,
+     "bbox_min": [
+      -69.7500001,
+      -39.0000001,
+      -1e-07
+     ],
+     "bbox_max": [
+      69.7500001,
+      39.0000001,
+      80.0000001
+     ],
+     "bbox_size": [
+      139.5000002,
+      78.0000002,
+      80.00000019999999
+     ],
+     "center": [
+      1.833909063313247e-14,
+      -3.1314039984012835e-15,
+      33.56916437350879
+     ],
+     "solids": 1,
+     "faces": 45,
+     "edges": 118,
+     "vertices": 76,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/modular_rack/export.py:export_step:bin_3u.step#0",
+     "kind": "export_step",
+     "label": "bin_3u.step",
+     "source": "models/캠핑/modular_rack/export.py",
+     "type": "shape",
+     "volume": 130166.91875000033,
+     "area": 120142.38580119587,
+     "bbox_min": [
+      -104.7500001,
+      -39.0000001,
+      -1e-07
+     ],
+     "bbox_max": [
+      104.7500001,
+      39.0000001,
+      80.0000001
+     ],
+     "bbox_size": [
+      209.5000002,
+      78.0000002,
+      80.00000019999999
+     ],
+     "center": [
+      1.587478586934046e-14,
+      -4.471770667419848e-16,
+      32.995862974561184
+     ],
+     "solids": 1,
+     "faces": 63,
+     "edges": 168,
+     "vertices": 108,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/modular_rack/export.py:export_step:basket_1u.step#0",
+     "kind": "export_step",
+     "label": "basket_1u.step",
+     "source": "models/캠핑/modular_rack/export.py",
+     "type": "shape",
+     "volume": 79308.7036647425,
+     "area": 76126.07627987288,
+     "bbox_min": [
+      -34.7500001,
+      -39.0000001,
+      -1e-07
+     ],
+     "bbox_max": [
+      34.7500001,
+      39.0000001,
+      160.0000001
+     ],
+     "bbox_size": [
+      69.5000002,
+      78.0000002,
+      160.0000002
+     ],
+     "center": [
+      8.086343949591749e-11,
+      2.9357514736100383e-15,
+      55.91741630716557
+     ],
+     "solids": 1,
+     "faces": 749,
+     "edges": 2230,
+     "vertices": 1484,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/modular_rack/export.py:export_step:basket_2u.step#0",
+     "kind": "export_step",
+     "label": "basket_2u.step",
+     "source": "models/캠핑/modular_rack/export.py",
+     "type": "shape",
+     "volume": 139055.45641773843,
+     "area": 122830.68140844128,
+     "bbox_min": [
+      -69.7500001,
+      -39.0000001,
+      -1e-07
+     ],
+     "bbox_max": [
+      69.7500001,
+      39.0000001,
+      160.0000001
+     ],
+     "bbox_size": [
+      139.5000002,
+      78.0000002,
+      160.0000002
+     ],
+     "center": [
+      7.507342488227563e-11,
+      -1.6325132678041726e-14,
+      52.25175167876193
+     ],
+     "solids": 1,
+     "faces": 1136,
+     "edges": 3377,
+     "vertices": 2244,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.modular_rack.frame",
+   "file": "models/캠핑/modular_rack/frame.py",
+   "status": "ok",
+   "duration": 2.62,
+   "shapes": [
+    {
+     "key": "models/캠핑/modular_rack/frame.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/modular_rack/frame.py",
+     "type": "shape",
+     "volume": 148150.70524999982,
+     "area": 56383.924454782216,
+     "bbox_min": [
+      -109.0,
+      -47.0,
+      -1e-07
+     ],
+     "bbox_max": [
+      109.0,
+      39.0,
+      40.000000000000014
+     ],
+     "bbox_size": [
+      218.0,
+      86.0,
+      40.000000100000015
+     ],
+     "center": [
+      -2.1860919443806708e-14,
+      -16.789103423994685,
+      20.029439277677685
+     ],
+     "solids": 1,
+     "faces": 72,
+     "edges": 198,
+     "vertices": 128,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.modular_rack.hook",
+   "file": "models/캠핑/modular_rack/hook.py",
+   "status": "ok",
+   "duration": 2.13,
+   "shapes": [
+    {
+     "key": "models/캠핑/modular_rack/hook.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/modular_rack/hook.py",
+     "type": "shape",
+     "volume": 18890.0,
+     "area": 10626.023515325964,
+     "bbox_min": [
+      -10.0000001,
+      -76.60000009999999,
+      -1e-07
+     ],
+     "bbox_max": [
+      10.0000001,
+      -40.0,
+      94.0000001
+     ],
+     "bbox_size": [
+      20.0000002,
+      36.60000009999999,
+      94.00000019999999
+     ],
+     "center": [
+      -1.9868113977156428e-15,
+      -56.52149285336156,
+      44.72935415563791
+     ],
+     "solids": 1,
+     "faces": 18,
+     "edges": 48,
+     "vertices": 32,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.modular_rack.params",
+   "file": "models/캠핑/modular_rack/params.py",
+   "status": "no-shape",
+   "duration": 1.98,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.tarp_magnet_holder.assembly",
+   "file": "models/캠핑/tarp_magnet_holder/assembly.py",
+   "status": "ok",
+   "duration": 2.12,
+   "shapes": [
+    {
+     "key": "models/캠핑/tarp_magnet_holder/assembly.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/tarp_magnet_holder/assembly.py",
+     "type": "shape",
+     "volume": 2429.8369769295705,
+     "area": 5602.782859708968,
+     "bbox_min": [
+      -41.5,
+      -19.0,
+      0.0
+     ],
+     "bbox_max": [
+      37.2,
+      19.0,
+      5.2
+     ],
+     "bbox_size": [
+      78.7,
+      38.0,
+      5.2
+     ],
+     "center": [
+      -0.2060338031216369,
+      8.34634048188323e-16,
+      2.537683984513469
+     ],
+     "solids": 2,
+     "faces": 19,
+     "edges": 32,
+     "vertices": 20,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.tarp_magnet_holder.bottom",
+   "file": "models/캠핑/tarp_magnet_holder/bottom.py",
+   "status": "ok",
+   "duration": 2.02,
+   "shapes": [
+    {
+     "key": "models/캠핑/tarp_magnet_holder/bottom.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/tarp_magnet_holder/bottom.py",
+     "type": "shape",
+     "volume": 1219.1827320204322,
+     "area": 3095.9467629189285,
+     "bbox_min": [
+      -19.0,
+      -19.0,
+      0.0
+     ],
+     "bbox_max": [
+      19.0,
+      19.0,
+      5.2
+     ],
+     "bbox_size": [
+      38.0,
+      38.0,
+      5.2
+     ],
+     "center": [
+      1.8649679779045748e-15,
+      -9.040713751510492e-18,
+      1.1491320471511837
+     ],
+     "solids": 1,
+     "faces": 8,
+     "edges": 11,
+     "vertices": 7,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.tarp_magnet_holder.top",
+   "file": "models/캠핑/tarp_magnet_holder/top.py",
+   "status": "ok",
+   "duration": 2.02,
+   "shapes": [
+    {
+     "key": "models/캠핑/tarp_magnet_holder/top.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/tarp_magnet_holder/top.py",
+     "type": "shape",
+     "volume": 1210.654244909138,
+     "area": 2506.83609679004,
+     "bbox_min": [
+      -16.700000000000003,
+      -16.700000000000003,
+      0.0
+     ],
+     "bbox_max": [
+      14.700000000000001,
+      16.700000000000003,
+      5.2
+     ],
+     "bbox_size": [
+      31.400000000000006,
+      33.400000000000006,
+      5.2
+     ],
+     "center": [
+      -0.2550171484686652,
+      -3.5124065607700295e-16,
+      3.9360176141722576
+     ],
+     "solids": 1,
+     "faces": 11,
+     "edges": 21,
+     "vertices": 13,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.수저통홀더.assembly",
+   "file": "models/캠핑/수저통홀더/assembly.py",
+   "status": "ok",
+   "duration": 13.71,
+   "shapes": [
+    {
+     "key": "models/캠핑/수저통홀더/assembly.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/수저통홀더/assembly.py",
+     "type": "shape",
+     "volume": 52457.14875011902,
+     "area": 137582.02829331683,
+     "bbox_min": [
+      -10.6,
+      -80.0,
+      -135.0000001
+     ],
+     "bbox_max": [
+      124.2674597716841,
+      80.0,
+      19.8
+     ],
+     "bbox_size": [
+      134.8674597716841,
+      160.0,
+      154.8000001
+     ],
+     "center": [
+      43.92241253703729,
+      0.3502470383922982,
+      -72.38101813095528
+     ],
+     "solids": 14,
+     "faces": 824,
+     "edges": 2345,
+     "vertices": 1550,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.수저통홀더.assembly_open",
+   "file": "models/캠핑/수저통홀더/assembly_open.py",
+   "status": "ok",
+   "duration": 6.95,
+   "shapes": [
+    {
+     "key": "models/캠핑/수저통홀더/assembly_open.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/수저통홀더/assembly_open.py",
+     "type": "shape",
+     "volume": 52457.14875011902,
+     "area": 137582.02829331683,
+     "bbox_min": [
+      -25.60159498794092,
+      -80.0,
+      -135.0000001
+     ],
+     "bbox_max": [
+      124.2674597716841,
+      80.0,
+      22.9
+     ],
+     "bbox_size": [
+      149.86905475962502,
+      160.0,
+      157.9000001
+     ],
+     "center": [
+      43.595164139852415,
+      0.35023778210602646,
+      -71.57507633348168
+     ],
+     "solids": 14,
+     "faces": 824,
+     "edges": 2345,
+     "vertices": 1550,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.수저통홀더.export_parts",
+   "file": "models/캠핑/수저통홀더/export_parts.py",
+   "status": "ok",
+   "duration": 4.33,
+   "shapes": [
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:export_step:clip_U.step#0",
+     "kind": "export_step",
+     "label": "clip_U.step",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "shape",
+     "volume": 3463.406000791035,
+     "area": 2885.33440901825,
+     "bbox_min": [
+      0.0,
+      8.881784197001252e-16,
+      0.0
+     ],
+     "bbox_max": [
+      17.93559997226856,
+      99.50000000000001,
+      6.200000000000031
+     ],
+     "bbox_size": [
+      17.93559997226856,
+      99.50000000000001,
+      6.200000000000031
+     ],
+     "center": [
+      10.740331739361489,
+      40.138738736748586,
+      2.8646499621700383
+     ],
+     "solids": 1,
+     "faces": 69,
+     "edges": 190,
+     "vertices": 123,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:export_stl:clip_U.stl#0",
+     "kind": "export_stl",
+     "label": "clip_U.stl",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "shape",
+     "volume": 3463.406000791035,
+     "area": 2885.33440901825,
+     "bbox_min": [
+      0.0,
+      8.881784197001252e-16,
+      0.0
+     ],
+     "bbox_max": [
+      17.93559997226856,
+      99.50000000000001,
+      6.200000000000031
+     ],
+     "bbox_size": [
+      17.93559997226856,
+      99.50000000000001,
+      6.200000000000031
+     ],
+     "center": [
+      10.740331739361489,
+      40.138738736748586,
+      2.8646499621700383
+     ],
+     "solids": 1,
+     "faces": 69,
+     "edges": 190,
+     "vertices": 123,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:export_step:clip_L.step#0",
+     "kind": "export_step",
+     "label": "clip_L.step",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "shape",
+     "volume": 1507.4030884257454,
+     "area": 1352.6511348918218,
+     "bbox_min": [
+      0.0,
+      -6.765080966029423e-15,
+      0.0
+     ],
+     "bbox_max": [
+      16.335599972268557,
+      44.154408906109865,
+      6.200000000000014
+     ],
+     "bbox_size": [
+      16.335599972268557,
+      44.15440890610987,
+      6.200000000000014
+     ],
+     "center": [
+      10.719145966258164,
+      22.974276047274046,
+      2.951205487301328
+     ],
+     "solids": 1,
+     "faces": 61,
+     "edges": 170,
+     "vertices": 111,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:export_stl:clip_L.stl#0",
+     "kind": "export_stl",
+     "label": "clip_L.stl",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "shape",
+     "volume": 1507.4030884257454,
+     "area": 1352.6511348918218,
+     "bbox_min": [
+      0.0,
+      -6.765080966029423e-15,
+      0.0
+     ],
+     "bbox_max": [
+      16.335599972268557,
+      44.154408906109865,
+      6.200000000000014
+     ],
+     "bbox_size": [
+      16.335599972268557,
+      44.15440890610987,
+      6.200000000000014
+     ],
+     "center": [
+      10.719145966258164,
+      22.974276047274046,
+      2.951205487301328
+     ],
+     "solids": 1,
+     "faces": 61,
+     "edges": 170,
+     "vertices": 111,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:export_step:clip_U_mirror.step#0",
+     "kind": "export_step",
+     "label": "clip_U_mirror.step",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "shape",
+     "volume": 3463.406000791034,
+     "area": 2885.33440901825,
+     "bbox_min": [
+      0.0,
+      -3.33066907387547e-16,
+      0.0
+     ],
+     "bbox_max": [
+      17.93559997226856,
+      99.50000000000001,
+      6.200000000000031
+     ],
+     "bbox_size": [
+      17.93559997226856,
+      99.50000000000001,
+      6.200000000000031
+     ],
+     "center": [
+      10.740331739361489,
+      59.361261263251436,
+      2.8646499621700383
+     ],
+     "solids": 1,
+     "faces": 69,
+     "edges": 190,
+     "vertices": 123,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:export_stl:clip_U_mirror.stl#0",
+     "kind": "export_stl",
+     "label": "clip_U_mirror.stl",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "shape",
+     "volume": 3463.406000791034,
+     "area": 2885.33440901825,
+     "bbox_min": [
+      0.0,
+      -3.33066907387547e-16,
+      0.0
+     ],
+     "bbox_max": [
+      17.93559997226856,
+      99.50000000000001,
+      6.200000000000031
+     ],
+     "bbox_size": [
+      17.93559997226856,
+      99.50000000000001,
+      6.200000000000031
+     ],
+     "center": [
+      10.740331739361489,
+      59.361261263251436,
+      2.8646499621700383
+     ],
+     "solids": 1,
+     "faces": 69,
+     "edges": 190,
+     "vertices": 123,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:export_step:clip_L_mirror.step#0",
+     "kind": "export_step",
+     "label": "clip_L_mirror.step",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "shape",
+     "volume": 1507.4030884257445,
+     "area": 1352.6511348918218,
+     "bbox_min": [
+      0.0,
+      -3.3306690738754696e-16,
+      0.0
+     ],
+     "bbox_max": [
+      16.335599972268557,
+      44.15440890610987,
+      6.200000000000014
+     ],
+     "bbox_size": [
+      16.335599972268557,
+      44.15440890610987,
+      6.200000000000014
+     ],
+     "center": [
+      10.719145966258164,
+      21.180132858835805,
+      2.9512054873013276
+     ],
+     "solids": 1,
+     "faces": 61,
+     "edges": 170,
+     "vertices": 111,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:export_stl:clip_L_mirror.stl#0",
+     "kind": "export_stl",
+     "label": "clip_L_mirror.stl",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "shape",
+     "volume": 1507.4030884257445,
+     "area": 1352.6511348918218,
+     "bbox_min": [
+      0.0,
+      -3.3306690738754696e-16,
+      0.0
+     ],
+     "bbox_max": [
+      16.335599972268557,
+      44.15440890610987,
+      6.200000000000014
+     ],
+     "bbox_size": [
+      16.335599972268557,
+      44.15440890610987,
+      6.200000000000014
+     ],
+     "center": [
+      10.719145966258164,
+      21.180132858835805,
+      2.9512054873013276
+     ],
+     "solids": 1,
+     "faces": 61,
+     "edges": 170,
+     "vertices": 111,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:export_step:latch_A.step#0",
+     "kind": "export_step",
+     "label": "latch_A.step",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "shape",
+     "volume": 1460.7280624237055,
+     "area": 2206.5598103338657,
+     "bbox_min": [
+      -1.4210854715202005e-15,
+      -4.440892098500626e-16,
+      0.0
+     ],
+     "bbox_max": [
+      45.19240286908742,
+      12.800000000000011,
+      8.00000000000001
+     ],
+     "bbox_size": [
+      45.19240286908742,
+      12.800000000000011,
+      8.00000000000001
+     ],
+     "center": [
+      16.254956243695347,
+      6.400000000000007,
+      3.2034232609201876
+     ],
+     "solids": 1,
+     "faces": 106,
+     "edges": 310,
+     "vertices": 206,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:export_stl:latch_A.stl#0",
+     "kind": "export_stl",
+     "label": "latch_A.stl",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "shape",
+     "volume": 1460.7280624237055,
+     "area": 2206.5598103338657,
+     "bbox_min": [
+      -1.4210854715202005e-15,
+      -4.440892098500626e-16,
+      0.0
+     ],
+     "bbox_max": [
+      45.19240286908742,
+      12.800000000000011,
+      8.00000000000001
+     ],
+     "bbox_size": [
+      45.19240286908742,
+      12.800000000000011,
+      8.00000000000001
+     ],
+     "center": [
+      16.254956243695347,
+      6.400000000000007,
+      3.2034232609201876
+     ],
+     "solids": 1,
+     "faces": 106,
+     "edges": 310,
+     "vertices": 206,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:export_step:latch_B.step#0",
+     "kind": "export_step",
+     "label": "latch_B.step",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "shape",
+     "volume": 395.54298958617176,
+     "area": 728.7276589519234,
+     "bbox_min": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bbox_max": [
+      22.5,
+      9.600000000000005,
+      5.000000000000005
+     ],
+     "bbox_size": [
+      22.5,
+      9.600000000000005,
+      5.000000000000005
+     ],
+     "center": [
+      13.16593779416253,
+      4.8,
+      2.093821996968908
+     ],
+     "solids": 1,
+     "faces": 148,
+     "edges": 438,
+     "vertices": 292,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:export_stl:latch_B.stl#0",
+     "kind": "export_stl",
+     "label": "latch_B.stl",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "shape",
+     "volume": 395.54298958617176,
+     "area": 728.7276589519234,
+     "bbox_min": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bbox_max": [
+      22.5,
+      9.600000000000005,
+      5.000000000000005
+     ],
+     "bbox_size": [
+      22.5,
+      9.600000000000005,
+      5.000000000000005
+     ],
+     "center": [
+      13.16593779416253,
+      4.8,
+      2.093821996968908
+     ],
+     "solids": 1,
+     "faces": 148,
+     "edges": 438,
+     "vertices": 292,
+     "is_valid": true
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:mesh_file:print_plate_A.stl#0",
+     "kind": "mesh_file",
+     "label": "print_plate_A.stl",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "mesh",
+     "volume": 6826.744401051447,
+     "area": 7173.126375834481,
+     "bbox_min": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bbox_max": [
+      87.46339416503906,
+      99.49927520751953,
+      8.0
+     ],
+     "bbox_size": [
+      87.46339416503906,
+      99.49927520751953,
+      8.0
+     ],
+     "triangles": 3908,
+     "is_watertight": true,
+     "bodies": 4
+    },
+    {
+     "key": "models/캠핑/수저통홀더/export_parts.py:mesh_file:print_plate_B.stl#0",
+     "kind": "mesh_file",
+     "label": "print_plate_B.stl",
+     "source": "models/캠핑/수저통홀더/export_parts.py",
+     "type": "mesh",
+     "volume": 6826.744447600053,
+     "area": 7173.126340603047,
+     "bbox_min": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bbox_max": [
+      87.46339416503906,
+      99.49927520751953,
+      8.0
+     ],
+     "bbox_size": [
+      87.46339416503906,
+      99.49927520751953,
+      8.0
+     ],
+     "triangles": 3908,
+     "is_watertight": true,
+     "bodies": 4
+    }
+   ],
+   "other_writes": [
+    "models/캠핑/수저통홀더/exports/print_plate_A.stl",
+    "models/캠핑/수저통홀더/exports/print_plate_B.stl"
+   ]
+  },
+  {
+   "module": "models.캠핑.수저통홀더.latch",
+   "file": "models/캠핑/수저통홀더/latch.py",
+   "status": "no-shape",
+   "duration": 1.97,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.캠핑.수저통홀더.model",
+   "file": "models/캠핑/수저통홀더/model.py",
+   "status": "ok",
+   "duration": 2.47,
+   "shapes": [
+    {
+     "key": "models/캠핑/수저통홀더/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/캠핑/수저통홀더/model.py",
+     "type": "shape",
+     "volume": 4564.019031377073,
+     "area": 3887.316061571494,
+     "bbox_min": [
+      -10.6,
+      -3.0000000000000213,
+      -109.4
+     ],
+     "bbox_max": [
+      7.335599972268557,
+      3.200000000000017,
+      19.8
+     ],
+     "bbox_size": [
+      17.935599972268555,
+      6.200000000000038,
+      129.20000000000002
+     ],
+     "center": [
+      1.0041040100078482,
+      -0.12461881259706915,
+      -37.50151719496084
+     ],
+     "solids": 2,
+     "faces": 121,
+     "edges": 333,
+     "vertices": 216,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.커피.distributor_stand.model",
+   "file": "models/커피/distributor_stand/model.py",
+   "status": "ok",
+   "duration": 3.03,
+   "shapes": [
+    {
+     "key": "models/커피/distributor_stand/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/커피/distributor_stand/model.py",
+     "type": "shape",
+     "volume": 33947.57047050505,
+     "area": 13166.680419024757,
+     "bbox_min": [
+      -39.75,
+      -39.75,
+      -1e-07
+     ],
+     "bbox_max": [
+      39.75,
+      39.75,
+      20.0
+     ],
+     "bbox_size": [
+      79.5,
+      79.5,
+      20.0000001
+     ],
+     "center": [
+      4.7845505698988696e-08,
+      1.7219456314874668e-08,
+      7.971268353378596
+     ],
+     "solids": 1,
+     "faces": 46,
+     "edges": 109,
+     "vertices": 66,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.커피.dutch_knob.model",
+   "file": "models/커피/dutch_knob/model.py",
+   "status": "ok",
+   "duration": 2.12,
+   "shapes": [
+    {
+     "key": "models/커피/dutch_knob/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/커피/dutch_knob/model.py",
+     "type": "shape",
+     "volume": 10549.586425539968,
+     "area": 5755.274087948704,
+     "bbox_min": [
+      -32.5,
+      -30.000000000000004,
+      -12.5
+     ],
+     "bbox_max": [
+      12.5,
+      15.0000001,
+      1.0000000088817842e-07
+     ],
+     "bbox_size": [
+      45.0,
+      45.0000001,
+      12.500000100000001
+     ],
+     "center": [
+      -9.999999999999996,
+      -4.850452347225348,
+      -5.159920408531164
+     ],
+     "solids": 2,
+     "faces": 38,
+     "edges": 84,
+     "vertices": 56,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.커피.feimaobuk_a2_cup.model",
+   "file": "models/커피/feimaobuk_a2_cup/model.py",
+   "status": "ok",
+   "duration": 2.12,
+   "shapes": [
+    {
+     "key": "models/커피/feimaobuk_a2_cup/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/커피/feimaobuk_a2_cup/model.py",
+     "type": "shape",
+     "volume": 116802.87192763989,
+     "area": 29580.356598208982,
+     "bbox_min": [
+      -31.000000000000053,
+      -31.0,
+      0.0
+     ],
+     "bbox_max": [
+      31.00000000000016,
+      31.0,
+      60.0
+     ],
+     "bbox_size": [
+      62.00000000000021,
+      62.0,
+      60.0
+     ],
+     "center": [
+      6.326984154836656e-14,
+      1.0940142437444466e-15,
+      27.125639211357093
+     ],
+     "solids": 1,
+     "faces": 28,
+     "edges": 63,
+     "vertices": 42,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.커피.flair58_splash_guard.export",
+   "file": "models/커피/flair58_splash_guard/export.py",
+   "status": "ok",
+   "duration": 2.62,
+   "shapes": [
+    {
+     "key": "models/커피/flair58_splash_guard/export.py:export_step:left.step#0",
+     "kind": "export_step",
+     "label": "left.step",
+     "source": "models/커피/flair58_splash_guard/export.py",
+     "type": "shape",
+     "volume": 186226.0796018262,
+     "area": 157040.25738086432,
+     "bbox_min": [
+      149.9999999,
+      -22.5,
+      -1e-07
+     ],
+     "bbox_max": [
+      302.5000001,
+      200.0000001,
+      200.0000001
+     ],
+     "bbox_size": [
+      152.50000020000002,
+      222.5000001,
+      200.0000002
+     ],
+     "center": [
+      262.6967001860902,
+      47.467525294669464,
+      91.36992696388042
+     ],
+     "solids": 1,
+     "faces": 24,
+     "edges": 66,
+     "vertices": 44,
+     "is_valid": true
+    },
+    {
+     "key": "models/커피/flair58_splash_guard/export.py:export_step:right.step#0",
+     "kind": "export_step",
+     "label": "right.step",
+     "source": "models/커피/flair58_splash_guard/export.py",
+     "type": "shape",
+     "volume": 201241.4100000001,
+     "area": 157390.0703570652,
+     "bbox_min": [
+      -2.5000001,
+      -22.5,
+      -1e-07
+     ],
+     "bbox_max": [
+      160.0,
+      200.0000001,
+      200.0000001
+     ],
+     "bbox_size": [
+      162.5000001,
+      222.5000001,
+      200.0000002
+     ],
+     "center": [
+      45.231701951899474,
+      43.783745813051056,
+      92.26122606806746
+     ],
+     "solids": 1,
+     "faces": 20,
+     "edges": 54,
+     "vertices": 36,
+     "is_valid": true
+    },
+    {
+     "key": "models/커피/flair58_splash_guard/export.py:export_step:assembly.step#0",
+     "kind": "export_step",
+     "label": "assembly.step",
+     "source": "models/커피/flair58_splash_guard/export.py",
+     "type": "shape",
+     "volume": 387467.4896018263,
+     "area": 314430.3277379295,
+     "bbox_min": [
+      -2.5000001,
+      -22.5,
+      -1e-07
+     ],
+     "bbox_max": [
+      302.5000001,
+      200.0000001,
+      200.0000001
+     ],
+     "bbox_size": [
+      305.00000020000004,
+      222.5000001,
+      200.0000002
+     ],
+     "center": [
+      149.75054587707163,
+      45.5542577382822,
+      91.83284654622447
+     ],
+     "solids": 2,
+     "faces": 44,
+     "edges": 120,
+     "vertices": 80,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.커피.flair58_splash_guard.guard",
+   "file": "models/커피/flair58_splash_guard/guard.py",
+   "status": "ok",
+   "duration": 2.27,
+   "shapes": [
+    {
+     "key": "models/커피/flair58_splash_guard/guard.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/커피/flair58_splash_guard/guard.py",
+     "type": "shape",
+     "volume": 387467.4896018263,
+     "area": 314430.3277379295,
+     "bbox_min": [
+      -2.5000001,
+      -22.5,
+      -1e-07
+     ],
+     "bbox_max": [
+      302.5000001,
+      200.0000001,
+      200.0000001
+     ],
+     "bbox_size": [
+      305.00000020000004,
+      222.5000001,
+      200.0000002
+     ],
+     "center": [
+      149.75054587707163,
+      45.5542577382822,
+      91.83284654622447
+     ],
+     "solids": 2,
+     "faces": 44,
+     "edges": 120,
+     "vertices": 80,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.커피.flair58_splash_guard.params",
+   "file": "models/커피/flair58_splash_guard/params.py",
+   "status": "no-shape",
+   "duration": 1.92,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.커피.portafilter_stand.model",
+   "file": "models/커피/portafilter_stand/model.py",
+   "status": "ok",
+   "duration": 2.57,
+   "shapes": [
+    {
+     "key": "models/커피/portafilter_stand/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/커피/portafilter_stand/model.py",
+     "type": "shape",
+     "volume": 144382.1482843878,
+     "area": 94017.76606510808,
+     "bbox_min": [
+      -50.0000001,
+      -50.00000010186279,
+      -1.0000022470914018e-07
+     ],
+     "bbox_max": [
+      50.0000001,
+      50.0000001,
+      90.00000010000058
+     ],
+     "bbox_size": [
+      100.0000002,
+      100.00000020186279,
+      90.0000002000008
+     ],
+     "center": [
+      1.713181422559515e-05,
+      1.246072355247346,
+      40.32433483338695
+     ],
+     "solids": 2,
+     "faces": 48,
+     "edges": 137,
+     "vertices": 87,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.커피.tamper_stand.model",
+   "file": "models/커피/tamper_stand/model.py",
+   "status": "ok",
+   "duration": 2.02,
+   "shapes": [
+    {
+     "key": "models/커피/tamper_stand/model.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/커피/tamper_stand/model.py",
+     "type": "shape",
+     "volume": 10679.451526796802,
+     "area": 6204.252791758143,
+     "bbox_min": [
+      -35.0,
+      -35.0,
+      0.0
+     ],
+     "bbox_max": [
+      35.0,
+      35.0,
+      10.0
+     ],
+     "bbox_size": [
+      70.0,
+      70.0,
+      10.0
+     ],
+     "center": [
+      1.2263479704615882e-14,
+      -3.660322239474506e-15,
+      5.0000000000000036
+     ],
+     "solids": 1,
+     "faces": 4,
+     "edges": 6,
+     "vertices": 4,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.커피.블로우호퍼_젠더.model",
+   "file": "models/커피/블로우호퍼_젠더/model.py",
+   "status": "ok",
+   "duration": 2.42,
+   "shapes": [
+    {
+     "key": "models/커피/블로우호퍼_젠더/model.py:finalize:_bore56.0#0",
+     "kind": "finalize",
+     "label": "_bore56.0",
+     "source": "models/커피/블로우호퍼_젠더/model.py",
+     "type": "shape",
+     "volume": 42512.89321747785,
+     "area": 15433.35968025515,
+     "bbox_min": [
+      -36.5,
+      -36.5,
+      -1e-07
+     ],
+     "bbox_max": [
+      36.5,
+      36.5,
+      31.0
+     ],
+     "bbox_size": [
+      73.0,
+      73.0,
+      31.0000001
+     ],
+     "center": [
+      -3.219379611021353e-05,
+      -0.001753234140639196,
+      17.48835633785632
+     ],
+     "solids": 1,
+     "faces": 34,
+     "edges": 72,
+     "vertices": 47,
+     "is_valid": true
+    },
+    {
+     "key": "models/커피/블로우호퍼_젠더/model.py:finalize:_bore56.5#0",
+     "kind": "finalize",
+     "label": "_bore56.5",
+     "source": "models/커피/블로우호퍼_젠더/model.py",
+     "type": "shape",
+     "volume": 41142.89323543026,
+     "area": 15393.448804150285,
+     "bbox_min": [
+      -36.5,
+      -36.5,
+      -1e-07
+     ],
+     "bbox_max": [
+      36.5,
+      36.5,
+      31.0
+     ],
+     "bbox_size": [
+      73.0,
+      73.0,
+      31.0000001
+     ],
+     "center": [
+      -3.424740040610893e-05,
+      -0.0017889723984346722,
+      17.554365189178565
+     ],
+     "solids": 1,
+     "faces": 40,
+     "edges": 93,
+     "vertices": 61,
+     "is_valid": true
+    },
+    {
+     "key": "models/커피/블로우호퍼_젠더/model.py:finalize:_bore57.0#0",
+     "kind": "finalize",
+     "label": "_bore57.0",
+     "source": "models/커피/블로우호퍼_젠더/model.py",
+     "type": "shape",
+     "volume": 39761.087331250295,
+     "area": 15349.441771772905,
+     "bbox_min": [
+      -36.5,
+      -36.5,
+      -1e-07
+     ],
+     "bbox_max": [
+      36.5,
+      36.5,
+      31.0
+     ],
+     "bbox_size": [
+      73.0,
+      73.0,
+      31.0000001
+     ],
+     "center": [
+      -4.08301411384224e-05,
+      -0.0015385455440951265,
+      17.625412765338044
+     ],
+     "solids": 1,
+     "faces": 36,
+     "edges": 81,
+     "vertices": 53,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.커피.블로우호퍼_젠더.plate",
+   "file": "models/커피/블로우호퍼_젠더/plate.py",
+   "status": "ok",
+   "duration": 2.42,
+   "shapes": [
+    {
+     "key": "models/커피/블로우호퍼_젠더/plate.py:finalize:_plate#0",
+     "kind": "finalize",
+     "label": "_plate",
+     "source": "models/커피/블로우호퍼_젠더/plate.py",
+     "type": "shape",
+     "volume": 123416.87378415841,
+     "area": 46176.25025617835,
+     "bbox_min": [
+      -77.0,
+      -77.0,
+      -4.3719890729560516e-15
+     ],
+     "bbox_max": [
+      77.0,
+      77.0,
+      31.000000100000005
+     ],
+     "bbox_size": [
+      154.0,
+      154.0,
+      31.00000010000001
+     ],
+     "center": [
+      -0.4495340321540086,
+      -14.402398055437502,
+      13.445413279729932
+     ],
+     "solids": 3,
+     "faces": 110,
+     "edges": 246,
+     "vertices": 161,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.화장실.dyson_dryer_hanger.export",
+   "file": "models/화장실/dyson_dryer_hanger/export.py",
+   "status": "ok",
+   "duration": 2.42,
+   "shapes": [
+    {
+     "key": "models/화장실/dyson_dryer_hanger/export.py:export_step:rib.step#0",
+     "kind": "export_step",
+     "label": "rib.step",
+     "source": "models/화장실/dyson_dryer_hanger/export.py",
+     "type": "shape",
+     "volume": 23306.22423959455,
+     "area": 13784.094523292959,
+     "bbox_min": [
+      22.0,
+      -82.30170592217178,
+      -147.0
+     ],
+     "bbox_max": [
+      28.0,
+      80.0,
+      21.400000000000006
+     ],
+     "bbox_size": [
+      6.0,
+      162.30170592217178,
+      168.4
+     ],
+     "center": [
+      24.999999999999993,
+      5.548360016749848,
+      -62.34324168987496
+     ],
+     "solids": 1,
+     "faces": 28,
+     "edges": 78,
+     "vertices": 52,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/dyson_dryer_hanger/export.py:export_step:connector_a.step#0",
+     "kind": "export_step",
+     "label": "connector_a.step",
+     "source": "models/화장실/dyson_dryer_hanger/export.py",
+     "type": "shape",
+     "volume": 4384.6799999999985,
+     "area": 2622.0,
+     "bbox_min": [
+      -33.0,
+      39.9,
+      15.4
+     ],
+     "bbox_max": [
+      33.0,
+      52.1,
+      21.4
+     ],
+     "bbox_size": [
+      66.0,
+      12.200000000000003,
+      5.999999999999998
+     ],
+     "center": [
+      0.0,
+      46.00000000000001,
+      18.24724540901503
+     ],
+     "solids": 1,
+     "faces": 14,
+     "edges": 36,
+     "vertices": 24,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/dyson_dryer_hanger/export.py:export_step:beam.step#0",
+     "kind": "export_step",
+     "label": "beam.step",
+     "source": "models/화장실/dyson_dryer_hanger/export.py",
+     "type": "shape",
+     "volume": 10615.2,
+     "area": 4459.04,
+     "bbox_min": [
+      -33.0,
+      6.4,
+      -147.0
+     ],
+     "bbox_max": [
+      33.0,
+      16.4,
+      -129.0
+     ],
+     "bbox_size": [
+      66.0,
+      9.999999999999998,
+      18.0
+     ],
+     "center": [
+      6.854282174790325e-16,
+      11.399999999999997,
+      -138.0
+     ],
+     "solids": 1,
+     "faces": 14,
+     "edges": 36,
+     "vertices": 24,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/dyson_dryer_hanger/export.py:export_step:assembly.step#0",
+     "kind": "export_step",
+     "label": "assembly.step",
+     "source": "models/화장실/dyson_dryer_hanger/export.py",
+     "type": "shape",
+     "volume": 38306.10423959455,
+     "area": 34649.229046585904,
+     "bbox_min": [
+      -33.0,
+      -82.30170592217178,
+      -147.0
+     ],
+     "bbox_max": [
+      33.0,
+      80.0,
+      21.400000000000006
+     ],
+     "bbox_size": [
+      66.0,
+      162.30170592217178,
+      168.4
+     ],
+     "center": [
+      -2.3323280652939538e-15,
+      9.435306533190094,
+      -69.64288666259816
+     ],
+     "solids": 4,
+     "faces": 84,
+     "edges": 228,
+     "vertices": 152,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.화장실.dyson_dryer_hanger.hanger",
+   "file": "models/화장실/dyson_dryer_hanger/hanger.py",
+   "status": "ok",
+   "duration": 2.22,
+   "shapes": [
+    {
+     "key": "models/화장실/dyson_dryer_hanger/hanger.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/화장실/dyson_dryer_hanger/hanger.py",
+     "type": "shape",
+     "volume": 478782.5270141123,
+     "area": 78029.91120368056,
+     "bbox_min": [
+      -34.00000000000001,
+      -82.30170592217178,
+      -291.0
+     ],
+     "bbox_max": [
+      34.00000000000001,
+      80.0,
+      21.400000000000006
+     ],
+     "bbox_size": [
+      68.00000000000001,
+      162.30170592217178,
+      312.4
+     ],
+     "center": [
+      1.8548963152231203e-15,
+      -32.70549016019288,
+      -138.08225549494756
+     ],
+     "solids": 6,
+     "faces": 91,
+     "edges": 237,
+     "vertices": 157,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.화장실.dyson_dryer_hanger.params",
+   "file": "models/화장실/dyson_dryer_hanger/params.py",
+   "status": "no-shape",
+   "duration": 1.97,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.화장실.어린이변기커버_고리.assembly",
+   "file": "models/화장실/어린이변기커버_고리/assembly.py",
+   "status": "ok",
+   "duration": 5.47,
+   "shapes": [
+    {
+     "key": "models/화장실/어린이변기커버_고리/assembly.py:export_step:ring_plate.step#0",
+     "kind": "export_step",
+     "label": "ring_plate.step",
+     "source": "models/화장실/어린이변기커버_고리/assembly.py",
+     "type": "shape",
+     "volume": 4610.0686740936035,
+     "area": 3033.737870991789,
+     "bbox_min": [
+      -8.0,
+      -21.0,
+      -3.3306690738754696e-16
+     ],
+     "bbox_max": [
+      53.0,
+      21.0000001,
+      5.0
+     ],
+     "bbox_size": [
+      61.0,
+      42.0000001,
+      5.0
+     ],
+     "center": [
+      25.419517997150503,
+      2.5127824742302013e-16,
+      2.5134779056630228
+     ],
+     "solids": 1,
+     "faces": 45,
+     "edges": 111,
+     "vertices": 68,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/assembly.py:export_step:base_plate.step#0",
+     "kind": "export_step",
+     "label": "base_plate.step",
+     "source": "models/화장실/어린이변기커버_고리/assembly.py",
+     "type": "shape",
+     "volume": 804.6125585657643,
+     "area": 957.0701173099328,
+     "bbox_min": [
+      -9.999999999999998,
+      -9.836666101886403,
+      0.0
+     ],
+     "bbox_max": [
+      10.0,
+      10.0,
+      4.000000000000057
+     ],
+     "bbox_size": [
+      20.0,
+      19.8366661018864,
+      4.000000000000057
+     ],
+     "center": [
+      9.312702316201374e-15,
+      1.4012841455389318,
+      1.844306759298945
+     ],
+     "solids": 1,
+     "faces": 22,
+     "edges": 60,
+     "vertices": 40,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/assembly.py:export_step:pin.step#0",
+     "kind": "export_step",
+     "label": "pin.step",
+     "source": "models/화장실/어린이변기커버_고리/assembly.py",
+     "type": "shape",
+     "volume": 397.267,
+     "area": 380.20274590501145,
+     "bbox_min": [
+      -1.5543122344752193e-16,
+      -4.400000000000001,
+      -1.554312234475219e-16
+     ],
+     "bbox_max": [
+      13.75,
+      4.4,
+      5.600000000000001
+     ],
+     "bbox_size": [
+      13.75,
+      8.8,
+      5.600000000000001
+     ],
+     "center": [
+      7.562845579924836,
+      2.0568638878238445e-16,
+      2.8000000000000007
+     ],
+     "solids": 1,
+     "faces": 26,
+     "edges": 72,
+     "vertices": 48,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/assembly.py:export_step:lid.step#0",
+     "kind": "export_step",
+     "label": "lid.step",
+     "source": "models/화장실/어린이변기커버_고리/assembly.py",
+     "type": "shape",
+     "volume": 517.9677493153317,
+     "area": 1191.0692592082748,
+     "bbox_min": [
+      -10.730009069179262,
+      -10.730009069179262,
+      0.0
+     ],
+     "bbox_max": [
+      10.730009069179262,
+      10.730009069179262,
+      4.6000000000000005
+     ],
+     "bbox_size": [
+      21.460018138358524,
+      21.460018138358524,
+      4.6000000000000005
+     ],
+     "center": [
+      -2.7435790614350832e-15,
+      -3.8176417720193936e-16,
+      1.3245505823051273
+     ],
+     "solids": 1,
+     "faces": 6,
+     "edges": 8,
+     "vertices": 5,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/assembly.py:export_step:assembly.step#0",
+     "kind": "export_step",
+     "label": "assembly.step",
+     "source": "models/화장실/어린이변기커버_고리/assembly.py",
+     "type": "shape",
+     "volume": 6329.915981974699,
+     "area": 5562.079993415006,
+     "bbox_min": [
+      -10.730009069179262,
+      -21.0,
+      -10.4
+     ],
+     "bbox_max": [
+      53.0,
+      21.0000001,
+      5.0
+     ],
+     "bbox_size": [
+      63.73000906917926,
+      42.0000001,
+      15.4
+     ],
+     "center": [
+      18.512998270897214,
+      -0.1781209774079845,
+      0.13715134628622655
+     ],
+     "solids": 4,
+     "faces": 99,
+     "edges": 251,
+     "vertices": 161,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/assembly.py:export_step:print_plate.step#0",
+     "kind": "export_step",
+     "label": "print_plate.step",
+     "source": "models/화장실/어린이변기커버_고리/assembly.py",
+     "type": "shape",
+     "volume": 7124.449981974699,
+     "area": 6322.485485225032,
+     "bbox_min": [
+      0.0,
+      0.0,
+      -1.554312234475219e-16
+     ],
+     "bbox_max": [
+      114.71001813835852,
+      71.46001823835853,
+      5.600000000000001
+     ],
+     "bbox_size": [
+      114.71001813835852,
+      71.46001823835853,
+      5.600000000000001
+     ],
+     "center": [
+      40.08580040719299,
+      34.020089601862985,
+      2.3993958078902793
+     ],
+     "solids": 6,
+     "faces": 151,
+     "edges": 395,
+     "vertices": 257,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/assembly.py:finalize:#0",
+     "kind": "finalize",
+     "label": "",
+     "source": "models/화장실/어린이변기커버_고리/assembly.py",
+     "type": "shape",
+     "volume": 31291.597490705077,
+     "area": 16907.06221591154,
+     "bbox_min": [
+      -65.0,
+      -40.0,
+      -10.4
+     ],
+     "bbox_max": [
+      53.0,
+      40.0,
+      5.0
+     ],
+     "bbox_size": [
+      118.0,
+      80.0,
+      15.4
+     ],
+     "center": [
+      -16.33450664321515,
+      -0.03603174372783675,
+      -1.9665358181632702
+     ],
+     "solids": 5,
+     "faces": 103,
+     "edges": 257,
+     "vertices": 165,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  },
+  {
+   "module": "models.화장실.어린이변기커버_고리.params",
+   "file": "models/화장실/어린이변기커버_고리/params.py",
+   "status": "no-shape",
+   "duration": 1.87,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.화장실.어린이변기커버_고리.parts",
+   "file": "models/화장실/어린이변기커버_고리/parts.py",
+   "status": "no-shape",
+   "duration": 1.92,
+   "shapes": [],
+   "other_writes": []
+  },
+  {
+   "module": "models.화장실.어린이변기커버_고리.work.render_parts",
+   "file": "models/화장실/어린이변기커버_고리/work/render_parts.py",
+   "status": "ok",
+   "duration": 4.97,
+   "shapes": [
+    {
+     "key": "models/화장실/어린이변기커버_고리/work/render_parts.py:export_step:_pin.step#0",
+     "kind": "export_step",
+     "label": "_pin.step",
+     "source": "models/화장실/어린이변기커버_고리/work/render_parts.py",
+     "type": "shape",
+     "volume": 397.26700000000005,
+     "area": 380.20274590501145,
+     "bbox_min": [
+      -4.4,
+      -2.8,
+      -8.85
+     ],
+     "bbox_max": [
+      4.4,
+      2.8,
+      4.9
+     ],
+     "bbox_size": [
+      8.8,
+      5.6,
+      13.75
+     ],
+     "center": [
+      -6.260020528159526e-17,
+      1.1044634360300758e-17,
+      -1.2871544200751623
+     ],
+     "solids": 1,
+     "faces": 26,
+     "edges": 72,
+     "vertices": 48,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/work/render_parts.py:export_step:_pin_print.step#0",
+     "kind": "export_step",
+     "label": "_pin_print.step",
+     "source": "models/화장실/어린이변기커버_고리/work/render_parts.py",
+     "type": "shape",
+     "volume": 397.267,
+     "area": 380.20274590501145,
+     "bbox_min": [
+      -1.5543122344752193e-16,
+      -4.400000000000001,
+      -1.554312234475219e-16
+     ],
+     "bbox_max": [
+      13.75,
+      4.4,
+      5.600000000000001
+     ],
+     "bbox_size": [
+      13.75,
+      8.8,
+      5.600000000000001
+     ],
+     "center": [
+      7.562845579924836,
+      2.0568638878238445e-16,
+      2.8000000000000007
+     ],
+     "solids": 1,
+     "faces": 26,
+     "edges": 72,
+     "vertices": 48,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/work/render_parts.py:export_step:_base.step#0",
+     "kind": "export_step",
+     "label": "_base.step",
+     "source": "models/화장실/어린이변기커버_고리/work/render_parts.py",
+     "type": "shape",
+     "volume": 804.6125585657643,
+     "area": 957.0701173099328,
+     "bbox_min": [
+      -9.999999999999998,
+      -10.0,
+      -1.4210854715202004e-14
+     ],
+     "bbox_max": [
+      10.0,
+      9.836666101886403,
+      4.000000000000043
+     ],
+     "bbox_size": [
+      20.0,
+      19.8366661018864,
+      4.000000000000057
+     ],
+     "center": [
+      9.24205537158727e-15,
+      -1.4012841455389329,
+      2.1556932407010976
+     ],
+     "solids": 1,
+     "faces": 22,
+     "edges": 60,
+     "vertices": 40,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/work/render_parts.py:export_step:_base_print.step#0",
+     "kind": "export_step",
+     "label": "_base_print.step",
+     "source": "models/화장실/어린이변기커버_고리/work/render_parts.py",
+     "type": "shape",
+     "volume": 804.6125585657643,
+     "area": 957.0701173099328,
+     "bbox_min": [
+      -9.999999999999998,
+      -9.836666101886403,
+      0.0
+     ],
+     "bbox_max": [
+      10.0,
+      10.0,
+      4.000000000000057
+     ],
+     "bbox_size": [
+      20.0,
+      19.8366661018864,
+      4.000000000000057
+     ],
+     "center": [
+      9.312702316201374e-15,
+      1.4012841455389318,
+      1.844306759298945
+     ],
+     "solids": 1,
+     "faces": 22,
+     "edges": 60,
+     "vertices": 40,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/work/render_parts.py:export_step:_lid.step#0",
+     "kind": "export_step",
+     "label": "_lid.step",
+     "source": "models/화장실/어린이변기커버_고리/work/render_parts.py",
+     "type": "shape",
+     "volume": 517.9677493153317,
+     "area": 1191.0692592082748,
+     "bbox_min": [
+      -10.730009069179262,
+      -10.730009069179262,
+      0.0
+     ],
+     "bbox_max": [
+      10.730009069179262,
+      10.730009069179262,
+      4.6000000000000005
+     ],
+     "bbox_size": [
+      21.460018138358524,
+      21.460018138358524,
+      4.6000000000000005
+     ],
+     "center": [
+      -2.7435790614350832e-15,
+      -3.8176417720193936e-16,
+      1.3245505823051273
+     ],
+     "solids": 1,
+     "faces": 6,
+     "edges": 8,
+     "vertices": 5,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/work/render_parts.py:export_step:_ring.step#0",
+     "kind": "export_step",
+     "label": "_ring.step",
+     "source": "models/화장실/어린이변기커버_고리/work/render_parts.py",
+     "type": "shape",
+     "volume": 4610.0686740936035,
+     "area": 3033.737870991789,
+     "bbox_min": [
+      -8.0,
+      -21.0,
+      -3.3306690738754696e-16
+     ],
+     "bbox_max": [
+      53.0,
+      21.0000001,
+      5.0
+     ],
+     "bbox_size": [
+      61.0,
+      42.0000001,
+      5.0
+     ],
+     "center": [
+      25.419517997150503,
+      2.5127824742302013e-16,
+      2.5134779056630228
+     ],
+     "solids": 1,
+     "faces": 45,
+     "edges": 111,
+     "vertices": 68,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/work/render_parts.py:export_step:_asm_exploded.step#0",
+     "kind": "export_step",
+     "label": "_asm_exploded.step",
+     "source": "models/화장실/어린이변기커버_고리/work/render_parts.py",
+     "type": "shape",
+     "volume": 6329.915981974699,
+     "area": 5562.079993415006,
+     "bbox_min": [
+      -10.730009069179262,
+      -21.0,
+      -22.4
+     ],
+     "bbox_max": [
+      53.0,
+      21.0,
+      16.9
+     ],
+     "bbox_size": [
+      63.73000906917926,
+      42.0,
+      39.3
+     ],
+     "center": [
+      18.51299827089721,
+      -0.1781209774079901,
+      3.515447008073508
+     ],
+     "solids": 4,
+     "faces": 99,
+     "edges": 251,
+     "vertices": 161,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/work/render_parts.py:export_step:_asm_cut_x.step#0",
+     "kind": "export_step",
+     "label": "_asm_cut_x.step",
+     "source": "models/화장실/어린이변기커버_고리/work/render_parts.py",
+     "type": "shape",
+     "volume": 1237.9802415955055,
+     "area": 1759.5149176566613,
+     "bbox_min": [
+      -10.730009069179262,
+      -10.730009069179262,
+      -10.400000000000002
+     ],
+     "bbox_max": [
+      4.884981308350689e-15,
+      10.730009069179262,
+      5.0
+     ],
+     "bbox_size": [
+      10.730009069179268,
+      21.460018138358524,
+      15.400000000000002
+     ],
+     "center": [
+      -4.083451745415309,
+      -0.45537512786418144,
+      -3.5802424816182663
+     ],
+     "solids": 4,
+     "faces": 54,
+     "edges": 139,
+     "vertices": 92,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/work/render_parts.py:export_step:_asm_cut_y.step#0",
+     "kind": "export_step",
+     "label": "_asm_cut_y.step",
+     "source": "models/화장실/어린이변기커버_고리/work/render_parts.py",
+     "type": "shape",
+     "volume": 3076.98819240012,
+     "area": 3008.6774744285576,
+     "bbox_min": [
+      -10.730009069179262,
+      -4.440892098500626e-15,
+      -10.400000000000002
+     ],
+     "bbox_max": [
+      53.00000000000001,
+      21.0,
+      5.0
+     ],
+     "bbox_size": [
+      63.73000906917927,
+      21.000000000000004,
+      15.400000000000002
+     ],
+     "center": [
+      19.04227710698728,
+      8.067589311236617,
+      0.34888163992767735
+     ],
+     "solids": 7,
+     "faces": 91,
+     "edges": 229,
+     "vertices": 146,
+     "is_valid": true
+    },
+    {
+     "key": "models/화장실/어린이변기커버_고리/work/render_parts.py:export_step:_asm_cut_y_cover.step#0",
+     "kind": "export_step",
+     "label": "_asm_cut_y_cover.step",
+     "source": "models/화장실/어린이변기커버_고리/work/render_parts.py",
+     "type": "shape",
+     "volume": 15557.828946765312,
+     "area": 9048.168585676825,
+     "bbox_min": [
+      -65.0,
+      -9.797174393178826e-15,
+      -10.400000000000002
+     ],
+     "bbox_max": [
+      53.00000000000001,
+      40.0,
+      5.0
+     ],
+     "bbox_size": [
+      118.0,
+      40.00000000000001,
+      15.400000000000002
+     ],
+     "center": [
+      -16.4268680687291,
+      15.30016952877176,
+      -1.936555370444183
+     ],
+     "solids": 8,
+     "faces": 97,
+     "edges": 247,
+     "vertices": 154,
+     "is_valid": true
+    }
+   ],
+   "other_writes": []
+  }
+ ]
+}
