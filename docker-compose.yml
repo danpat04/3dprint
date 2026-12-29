@@ -24,6 +24,11 @@ services:
       - "127.0.0.1:3939:3939"
     volumes:
       - ./models:/app/models
+    # root 로 돌면 models/ 에 root 소유 파일이 생겨 web·modeler(uid 1000)가 못 쓴다
+    user: "1000:1000"
+    environment:
+      # uid 1000 은 이미지에 홈이 없다. ocp_vscode 가 ~/.ocpvscode 를 쓰므로 쓸 수 있는 곳으로
+      - HOME=/tmp
     restart: unless-stopped
 
   feedback:
@@ -35,6 +40,8 @@ services:
       # 개발 편의: 코드 변경이 rebuild 없이 반영됨 (디렉토리 마운트라 단일파일 inode 문제 없음)
       # inject.js(정적)는 즉시, server.py 변경은 `docker compose restart feedback` 로 반영
       - ./feedback_tool:/app
+    # viewer 와 같은 이유 — feedback/ · _drafts/ 를 root 소유로 만들지 않는다
+    user: "1000:1000"
     restart: unless-stopped
 
 volumes:
