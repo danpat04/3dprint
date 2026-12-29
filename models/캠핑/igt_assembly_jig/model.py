@@ -116,7 +116,8 @@ def build_jig():
             fillet([v for v in vs if near(v.X, y_bar_in)
                     and v.Y in (HDL_Z0 + HDL_STRUT, HDL_Z1 - HDL_STRUT)],
                    HDL_R_IN)
-            fillet([v for v in vs if near(v.X, y_out)], HDL_R_OUT)
+            # 앞 fillet 뒤에는 꼭짓점을 다시 고른다 (build123d 0.11+ 는 옛 참조를 조용히 무시)
+            fillet([v for v in hp.vertices() if near(v.X, y_out)], HDL_R_OUT)
         extrude(hp.sketch, amount=HDL_W)
 
         # 창 안쪽 테두리(손가락 닿는 모서리) 챔퍼 — x=0/15 양쪽 면의

@@ -235,10 +235,10 @@ def build_inner_shell_cover():
                 align=ALIGN_BOTTOM, mode=Mode.SUBTRACT)
         Box(PASS_HOLE_Y, PASS_HOLE_X, PILLAR_H + 2,
             align=ALIGN_BOTTOM, mode=Mode.SUBTRACT)
-        chamfer(
-            [e for e in part.edges() if abs(e.center().Z - PILLAR_H) < 0.01],
-            length=PILLAR_CHAMFER_SIDE, length2=PILLAR_CHAMFER_TOP,
-        )
+        # 비대칭 챔퍼는 reference 면이 있어야 방향이 정해진다 (윗면 쪽 0.3, 옆면 쪽 0.5)
+        for top in [f for f in part.faces() if abs(f.center().Z - PILLAR_H) < 0.01]:
+            chamfer(top.edges(), length=PILLAR_CHAMFER_TOP,
+                    length2=PILLAR_CHAMFER_SIDE, reference=top)
         # Spring pins — ring_hole 위치에 통합. 둥근 머리 아래 향함.
         with Locations(*[(x, y, PIN_CYL_BOTTOM_Z) for x, y, _ in ring_hole_locs]):
             Cylinder(PIN_D / 2, PIN_CYL_H, align=ALIGN_BOTTOM)

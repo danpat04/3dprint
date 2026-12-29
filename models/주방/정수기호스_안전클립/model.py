@@ -43,8 +43,10 @@ with BuildPart() as part:
         eps = 0.01
         step = vertices().filter_by_position(Axis.Y, -1.0 - eps, -1.0 + eps)
         concave = step.filter_by(lambda v: abs(abs(v.X) - ARM_OUT) < eps)
-        convex = step.filter_by(lambda v: abs(abs(v.X) - W / 2) < eps)
         fillet(concave, 0.9)
+        # 앞 fillet 뒤에는 꼭짓점을 다시 고른다 (build123d 0.11+ 는 옛 참조를 조용히 무시)
+        step = vertices().filter_by_position(Axis.Y, -1.0 - eps, -1.0 + eps)
+        convex = step.filter_by(lambda v: abs(abs(v.X) - W / 2) < eps)
         fillet(convex, 0.3)
         fillet(vertices().filter_by_position(Axis.Y, -BOT - eps, -BOT + eps), 0.5)
     extrude(amount=T)
