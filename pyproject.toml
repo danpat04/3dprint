@@ -4,14 +4,16 @@ version = "0.1.0"
 description = "3D modeling for 3D printing with build123d"
 requires-python = ">=3.11"
 dependencies = [
-    "build123d",
+    "build123d>=0.14,<0.15",
     "f3d>=3.5.0",
-    "ocp-vscode",
     # 메시에서 출발하는 모델(온라인 STL 변형)용. 장난감/호박등_커버 가 쓴다 —
     # 반경 맵 필터링(scipy), 등위면 추출(scikit-image), 메시 입출력·단순화(trimesh)
     "trimesh",
     "scipy",
     "scikit-image",
+    # build123d 0.11 부터 딸려 오지 않는다. 장난감/호박등_커버 의 work/rmap.py · cavity.py 가
+    # 광선 교차(vtkOBBTree)에 쓴다
+    "vtk",
 ]
 
 [tool.hatch.build.targets.wheel]
